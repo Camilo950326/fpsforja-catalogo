@@ -1,0 +1,5984 @@
+{
+ "version": 2,
+ "actualizado": "2026-12-14",
+ "moneda": "USD",
+ "aviso": "Precios de referencia en dólares de EE. UU. (con \"estimado\": true cuando no se encontró un precio publicado). Los puntajes de 0 a 100 son una estimación de la app; los FPS solo salen de pruebas publicadas.",
+ "fuentes_datos": [
+  {
+   "categoria": "graficas (precio)",
+   "fuente": "Tom's Hardware, rastreador de precios de GPU",
+   "fecha": "2026-10-26",
+   "url": "https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking",
+   "nota": "En diciembre otros rastreadores muestran precios más altos en varias tarjetas."
+  },
+  {
+   "categoria": "graficas (rendimiento)",
+   "fuente": "Tom's Hardware, jerarquía de GPU (1440p, 11 juegos, Ryzen 7 9800X3D)",
+   "fecha": "2026-06-24",
+   "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+   "nota": "potencia = fps 1440p / 118,6 x 100 (RTX 4080 Super = 100). Arc A380, A750 y A770 no están en la tabla: potencia estimada."
+  },
+  {
+   "categoria": "graficas (consumo)",
+   "fuente": "Fichas técnicas de los fabricantes",
+   "fecha": "",
+   "url": "",
+   "nota": "tgp_w aproximado, de memoria de las fichas publicadas."
+  },
+  {
+   "categoria": "procesadores (precio)",
+   "fuente": "Tom's Hardware, precios más bajos de CPU y TechSpot",
+   "fecha": "2026-11-29",
+   "url": "https://www.tomshardware.com/gift-guides-seasonal-sales/lowest-cpu-prices-2026",
+   "nota": "Ryzen 5 7500F, 7700X3D, 9850X3D y Core i5-14400F salen de TechSpot (24-nov-2026)."
+  },
+  {
+   "categoria": "procesadores (rendimiento)",
+   "fuente": "Tom's Hardware, jerarquía de CPU (1080p, 17 juegos, RTX 5090)",
+   "fecha": "2026-11-20",
+   "url": "https://www.tomshardware.com/reviews/cpu-hierarchy,4312.html",
+   "nota": "Ryzen 9850X3D = 100. Los Ryzen 5000 y otros que no están en la tabla llevan potencia estimada."
+  },
+  {
+   "categoria": "placas base",
+   "fuente": "Tom's Hardware, ofertas de placas",
+   "fecha": "2026-12-03",
+   "url": "https://www.tomshardware.com/pc-components/motherboards/best-motherboard-deals-amd-intel",
+   "nota": "Socket y tipo de memoria según el chipset."
+  },
+  {
+   "categoria": "almacenamiento",
+   "fuente": "Tom's Hardware, precios de SSD",
+   "fecha": "2026-10-27",
+   "url": "https://www.tomshardware.com/pc-components/ssds/ssd-price-tracking-2026-lowest-price-on-every-m-2-ssd",
+   "nota": ""
+  },
+  {
+   "categoria": "fuentes",
+   "fuente": "ShopSavvy",
+   "fecha": "2026-12-06",
+   "url": "https://shopsavvy.com/pc-parts/power-supplies",
+   "nota": ""
+  },
+  {
+   "categoria": "memoria RAM",
+   "fuente": "Rastreadores de precios citados por shattered.io",
+   "fecha": "2026-12-05",
+   "url": "https://shattered.io/ram-prices-q4-2026-up-13-18-percent-no-relief-before-2027-dec-5/",
+   "nota": "Kit DDR5 de 32 GB desde unos 439 dólares; 64 GB desde unos 947."
+  },
+  {
+   "categoria": "tarjetas antiguas",
+   "fuente": "Tom's Hardware, jerarquía de GPU, página 2 (2022-2024): FPS en 1080p y 1440p",
+   "fecha": "consultada el 2026-12-14",
+   "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388-2.html",
+   "nota": "GTX 1650 a RTX 2070, RX 5500 XT a 5700 XT, RX 6400 y 6500 XT. Se pasan a la escala actual con la RTX 3050, que está en las dos tablas."
+  },
+  {
+   "categoria": "tarjetas antiguas",
+   "fuente": "Tom's Hardware, jerarquía de GPU, página 3 (2020-2021, ya no se actualiza): puntaje relativo",
+   "fecha": "consultada el 2026-12-14",
+   "url": "https://www.tomshardware.com/reviews/gpu-hierarchy%2C4388-3.html",
+   "nota": "GTX 1050 a 1080 Ti, RX 550 a 590 y Vega. Un solo puntaje por tarjeta; la conversión a FPS es estimada."
+  },
+  {
+   "categoria": "procesadores y placas antiguos",
+   "fuente": "Estimación de la app",
+   "nota": "La potencia de los procesadores antiguos es una estimación propia, en la misma escala que el Ryzen 5 5500 = 50. Los precios son de referencia y varían mucho entre nuevo y usado."
+  },
+  {
+   "categoria": "fps (pruebas por juego)",
+   "fuente": "GamersNexus: RTX 5060 y RTX 5070 Ti",
+   "fecha": "2025-07-21 y 2025-02-21",
+   "url": "https://gamersnexus.net/gpus/forbidden-review-nvidia-rtx-5060-gpu-benchmarks",
+   "nota": "FPS promedio publicados en el texto de las reseñas."
+  },
+  {
+   "categoria": "fps (pruebas por juego)",
+   "fuente": "Notebookcheck: páginas de Cyberpunk 2077, Kingdom Come: Deliverance 2, Baldur's Gate 3, Resident Evil Requiem, Call of Duty: Black Ops 7, ARC Raiders y Forza Horizon 6",
+   "fecha": "consultadas el 2026-12-14",
+   "url": "https://www.notebookcheck.net/Ranking-of-desktop-GPUs-in-demanding-PC-games.1082241.0.html",
+   "nota": "Se usaron solo las filas de tarjetas de escritorio con ajuste y resolución claros."
+  },
+  {
+   "categoria": "fps (escala entre tarjetas)",
+   "fuente": "Tom's Hardware, jerarquía de GPU: FPS a 1080p, 1440p y 4K (Ultra, 11 juegos)",
+   "fecha": "2026-10-26",
+   "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+   "nota": "Se usa para pasar una prueba de una tarjeta a otra. Arc A380, A750 y A770 no están: se estimaron. El dato de 1080p de la RX 7600 XT se corrigió."
+  }
+ ],
+ "placas": [
+  {
+   "nombre": "Gigabyte B550M K",
+   "precio": 74.99,
+   "socket": "AM4",
+   "ram": "DDR4"
+  },
+  {
+   "nombre": "MSI Pro B550M-VC Wifi",
+   "precio": 109.99,
+   "socket": "AM4",
+   "ram": "DDR4"
+  },
+  {
+   "nombre": "Asus TUF Gaming B550-Plus Wifi II",
+   "precio": 119.99,
+   "socket": "AM4",
+   "ram": "DDR4"
+  },
+  {
+   "nombre": "MSI PRO H610M-E DDR4",
+   "precio": 75,
+   "socket": "LGA1700",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "Asus B760M-AYW Wifi D4 II",
+   "precio": 99.99,
+   "socket": "LGA1700",
+   "ram": "DDR4"
+  },
+  {
+   "nombre": "Asus Z790 Gaming Wifi 7",
+   "precio": 149.99,
+   "socket": "LGA1700",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Gigabyte Z790 Eagle AX",
+   "precio": 169.99,
+   "socket": "LGA1700",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Gigabyte B860 Aorus Elite Wifi7 Ice",
+   "precio": 179.99,
+   "socket": "LGA1851",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Asus ROG Strix Z890-E Gaming Wifi",
+   "precio": 289.99,
+   "socket": "LGA1851",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Gigabyte Z890 Aorus Master",
+   "precio": 349.99,
+   "socket": "LGA1851",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "ASRock A620M-HDV/M.2+",
+   "precio": 85,
+   "socket": "AM5",
+   "ram": "DDR5",
+   "estimado": true
+  },
+  {
+   "nombre": "Gigabyte B650 Eagle AX",
+   "precio": 139.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Asus TUF Gaming B650E-E Wifi",
+   "precio": 139.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Asus B850 Max Gaming Wifi",
+   "precio": 149.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Asus TUF Gaming B850M-E Wifi",
+   "precio": 169.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "MSI B850 Gaming Plus Wifi",
+   "precio": 179.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "MSI B850 Tomahawk Max Wifi",
+   "precio": 181.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Gigabyte B850M Aorus Elite Wifi6E Ice",
+   "precio": 187.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "ASRock X870 Livemixer Wifi",
+   "precio": 189.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Gigabyte X870 Eagle Wifi7",
+   "precio": 209.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Gigabyte B850 Aorus Elite Wifi7 Ice",
+   "precio": 228,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Asus ROG Strix B850-F Gaming Wifi",
+   "precio": 259.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Gigabyte X870 Aorus Elite Wifi7 Ice",
+   "precio": 259.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Gigabyte X870E Aorus Elite Wifi7",
+   "precio": 289.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Asus TUF Gaming X870-Pro Wifi7 Neo",
+   "precio": 305.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Gigabyte X870E Aorus Pro Ice",
+   "precio": 319.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Gigabyte X870E Aorus Elite X3D",
+   "precio": 329.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Gigabyte X870E Aorus Pro X3D Ice",
+   "precio": 329.99,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Asus ROG Strix X870E-E Gaming Wifi",
+   "precio": 373.31,
+   "socket": "AM5",
+   "ram": "DDR5"
+  },
+  {
+   "nombre": "Gigabyte H310M S2H",
+   "precio": 55,
+   "socket": "LGA1151",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "ASRock B360M-HDV",
+   "precio": 60,
+   "socket": "LGA1151",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "Gigabyte B365M DS3H",
+   "precio": 70,
+   "socket": "LGA1151",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "MSI Z390-A Pro",
+   "precio": 100,
+   "socket": "LGA1151",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "ASRock H410M-HDV",
+   "precio": 60,
+   "socket": "LGA1200",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "Gigabyte B460M DS3H",
+   "precio": 65,
+   "socket": "LGA1200",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "MSI B560M Pro-VDH",
+   "precio": 85,
+   "socket": "LGA1200",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "Gigabyte Z490 UD",
+   "precio": 110,
+   "socket": "LGA1200",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "MSI Z590-A Pro",
+   "precio": 130,
+   "socket": "LGA1200",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "ASRock A320M-HDV R4.0",
+   "precio": 50,
+   "socket": "AM4",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "MSI B450M Pro-VDH Max",
+   "precio": 65,
+   "socket": "AM4",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "Gigabyte B450M DS3H V2",
+   "precio": 70,
+   "socket": "AM4",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "ASRock B450 Pro4",
+   "precio": 85,
+   "socket": "AM4",
+   "ram": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "Asus ROG Strix B450-F Gaming II",
+   "precio": 110,
+   "socket": "AM4",
+   "ram": "DDR4",
+   "estimado": true
+  }
+ ],
+ "procesadores": [
+  {
+   "nombre": "Ryzen 5 5500",
+   "precio": 92,
+   "socket": "AM4",
+   "potencia": 50,
+   "consumo_w": 88,
+   "potencia_fuente": "estimada",
+   "aviso": "Con placas A320, B350 o B450 revisa que la BIOS sea compatible con este procesador. Las placas B550 no tienen ese problema."
+  },
+  {
+   "nombre": "Ryzen 5 5600",
+   "precio": 138,
+   "socket": "AM4",
+   "potencia": 55,
+   "consumo_w": 88,
+   "potencia_fuente": "estimada",
+   "aviso": "Con placas A320, B350 o B450 revisa que la BIOS sea compatible con este procesador. Las placas B550 no tienen ese problema."
+  },
+  {
+   "nombre": "Ryzen 5 5600X",
+   "precio": 196,
+   "socket": "AM4",
+   "potencia": 57,
+   "consumo_w": 88,
+   "potencia_fuente": "estimada",
+   "aviso": "Con placas A320, B350 o B450 revisa que la BIOS sea compatible con este procesador. Las placas B550 no tienen ese problema."
+  },
+  {
+   "nombre": "Ryzen 7 5700X",
+   "precio": 188,
+   "socket": "AM4",
+   "potencia": 58,
+   "consumo_w": 88,
+   "potencia_fuente": "estimada",
+   "aviso": "Con placas A320, B350 o B450 revisa que la BIOS sea compatible con este procesador. Las placas B550 no tienen ese problema."
+  },
+  {
+   "nombre": "Ryzen 7 5800X",
+   "precio": 188,
+   "socket": "AM4",
+   "potencia": 59,
+   "consumo_w": 142,
+   "potencia_fuente": "estimada",
+   "aviso": "Con placas A320, B350 o B450 revisa que la BIOS sea compatible con este procesador. Las placas B550 no tienen ese problema."
+  },
+  {
+   "nombre": "Ryzen 9 5950X",
+   "precio": 399,
+   "socket": "AM4",
+   "potencia": 61,
+   "consumo_w": 142,
+   "potencia_fuente": "estimada",
+   "aviso": "Con placas A320, B350 o B450 revisa que la BIOS sea compatible con este procesador. Las placas B550 no tienen ese problema."
+  },
+  {
+   "nombre": "Ryzen 7 5800X3D",
+   "precio": 369,
+   "socket": "AM4",
+   "potencia": 73,
+   "consumo_w": 142,
+   "potencia_fuente": "estimada",
+   "aviso": "Con placas A320, B350 o B450 revisa que la BIOS sea compatible con este procesador. Las placas B550 no tienen ese problema."
+  },
+  {
+   "nombre": "Ryzen 7 5700X3D",
+   "precio": 499,
+   "socket": "AM4",
+   "potencia": 71,
+   "consumo_w": 142,
+   "potencia_fuente": "estimada",
+   "aviso": "Con placas A320, B350 o B450 revisa que la BIOS sea compatible con este procesador. Las placas B550 no tienen ese problema."
+  },
+  {
+   "nombre": "Ryzen 9 5900X",
+   "precio": 629,
+   "socket": "AM4",
+   "potencia": 60,
+   "consumo_w": 142,
+   "potencia_fuente": "estimada",
+   "aviso": "Con placas A320, B350 o B450 revisa que la BIOS sea compatible con este procesador. Las placas B550 no tienen ese problema."
+  },
+  {
+   "nombre": "Ryzen 5 7500F",
+   "precio": 145,
+   "socket": "AM5",
+   "potencia": 64,
+   "consumo_w": 88,
+   "potencia_fuente": "estimada"
+  },
+  {
+   "nombre": "Ryzen 5 7600X",
+   "precio": 157,
+   "socket": "AM5",
+   "potencia": 67,
+   "consumo_w": 142,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Ryzen 5 7600",
+   "precio": 240,
+   "socket": "AM5",
+   "potencia": 65,
+   "consumo_w": 88,
+   "potencia_fuente": "estimada"
+  },
+  {
+   "nombre": "Ryzen 5 9600X",
+   "precio": 169,
+   "socket": "AM5",
+   "potencia": 73,
+   "consumo_w": 88,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026",
+   "aviso": "Este procesador puede requerir actualizar la BIOS de la placa."
+  },
+  {
+   "nombre": "Ryzen 7 7700X",
+   "precio": 209,
+   "socket": "AM5",
+   "potencia": 71,
+   "consumo_w": 142,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Ryzen 7 7700",
+   "precio": 309,
+   "socket": "AM5",
+   "potencia": 69,
+   "consumo_w": 88,
+   "potencia_fuente": "estimada"
+  },
+  {
+   "nombre": "Ryzen 7 9700X",
+   "precio": 254,
+   "socket": "AM5",
+   "potencia": 75,
+   "consumo_w": 88,
+   "potencia_fuente": "estimada",
+   "aviso": "Este procesador puede requerir actualizar la BIOS de la placa."
+  },
+  {
+   "nombre": "Ryzen 9 7900X",
+   "precio": 322,
+   "socket": "AM5",
+   "potencia": 69,
+   "consumo_w": 230,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Ryzen 9 7900",
+   "precio": 342,
+   "socket": "AM5",
+   "potencia": 68,
+   "consumo_w": 88,
+   "potencia_fuente": "estimada"
+  },
+  {
+   "nombre": "Ryzen 9 9900X",
+   "precio": 319,
+   "socket": "AM5",
+   "potencia": 74,
+   "consumo_w": 162,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026",
+   "aviso": "Este procesador puede requerir actualizar la BIOS de la placa."
+  },
+  {
+   "nombre": "Ryzen 7 7700X3D",
+   "precio": 299,
+   "socket": "AM5",
+   "potencia": 80,
+   "consumo_w": 142,
+   "potencia_fuente": "estimada"
+  },
+  {
+   "nombre": "Ryzen 7 7800X3D",
+   "precio": 339,
+   "socket": "AM5",
+   "potencia": 86,
+   "consumo_w": 162,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Ryzen 7 9800X3D",
+   "precio": 410,
+   "socket": "AM5",
+   "potencia": 97,
+   "consumo_w": 162,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026",
+   "aviso": "Este procesador puede requerir actualizar la BIOS de la placa."
+  },
+  {
+   "nombre": "Ryzen 7 9850X3D",
+   "precio": 409,
+   "socket": "AM5",
+   "potencia": 100,
+   "consumo_w": 162,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026",
+   "aviso": "Este procesador puede requerir actualizar la BIOS de la placa."
+  },
+  {
+   "nombre": "Ryzen 9 9950X",
+   "precio": 489,
+   "socket": "AM5",
+   "potencia": 77,
+   "consumo_w": 230,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026",
+   "aviso": "Este procesador puede requerir actualizar la BIOS de la placa."
+  },
+  {
+   "nombre": "Ryzen 9 9900X3D",
+   "precio": 526,
+   "socket": "AM5",
+   "potencia": 87,
+   "consumo_w": 230,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026",
+   "aviso": "Este procesador puede requerir actualizar la BIOS de la placa."
+  },
+  {
+   "nombre": "Ryzen 9 9950X3D",
+   "precio": 583,
+   "socket": "AM5",
+   "potencia": 96,
+   "consumo_w": 230,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026",
+   "aviso": "Este procesador puede requerir actualizar la BIOS de la placa."
+  },
+  {
+   "nombre": "Ryzen 9 7950X",
+   "precio": 623,
+   "socket": "AM5",
+   "potencia": 71,
+   "consumo_w": 230,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Ryzen 9 7950X3D",
+   "precio": 658,
+   "socket": "AM5",
+   "potencia": 84,
+   "consumo_w": 162,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Ryzen 9 7900X3D",
+   "precio": 699,
+   "socket": "AM5",
+   "potencia": 77,
+   "consumo_w": 162,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Ryzen 9 9950X3D2",
+   "precio": 799,
+   "socket": "AM5",
+   "potencia": 96,
+   "consumo_w": 230,
+   "potencia_fuente": "estimada",
+   "aviso": "Este procesador puede requerir actualizar la BIOS de la placa."
+  },
+  {
+   "nombre": "Core i3-14100F",
+   "precio": 95,
+   "socket": "LGA1700",
+   "potencia": 48,
+   "consumo_w": 110,
+   "potencia_fuente": "estimada"
+  },
+  {
+   "nombre": "Core i3-14100",
+   "precio": 119,
+   "socket": "LGA1700",
+   "potencia": 48,
+   "consumo_w": 110,
+   "potencia_fuente": "estimada"
+  },
+  {
+   "nombre": "Core i5-14400F",
+   "precio": 155,
+   "socket": "LGA1700",
+   "potencia": 58,
+   "consumo_w": 154,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core i5-14400",
+   "precio": 169,
+   "socket": "LGA1700",
+   "potencia": 58,
+   "consumo_w": 154,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core i5-14600KF",
+   "precio": 232,
+   "socket": "LGA1700",
+   "potencia": 73,
+   "consumo_w": 181,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core i5-14600K",
+   "precio": 244,
+   "socket": "LGA1700",
+   "potencia": 73,
+   "consumo_w": 181,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core i7-14700KF",
+   "precio": 279,
+   "socket": "LGA1700",
+   "potencia": 76,
+   "consumo_w": 253,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core i7-14700K",
+   "precio": 299,
+   "socket": "LGA1700",
+   "potencia": 76,
+   "consumo_w": 253,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core i9-14900KF",
+   "precio": 344,
+   "socket": "LGA1700",
+   "potencia": 78,
+   "consumo_w": 253,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core i9-14900K",
+   "precio": 359,
+   "socket": "LGA1700",
+   "potencia": 78,
+   "consumo_w": 253,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core Ultra 5 225F",
+   "precio": 129,
+   "socket": "LGA1851",
+   "potencia": 63,
+   "consumo_w": 121,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core Ultra 5 225",
+   "precio": 164,
+   "socket": "LGA1851",
+   "potencia": 63,
+   "consumo_w": 121,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core Ultra 5 245KF",
+   "precio": 169,
+   "socket": "LGA1851",
+   "potencia": 67,
+   "consumo_w": 159,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core Ultra 5 245K",
+   "precio": 169,
+   "socket": "LGA1851",
+   "potencia": 67,
+   "consumo_w": 159,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core Ultra 5 250K Plus",
+   "precio": 219,
+   "socket": "LGA1851",
+   "potencia": 73,
+   "consumo_w": 159,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core Ultra 7 270K Plus",
+   "precio": 249,
+   "socket": "LGA1851",
+   "potencia": 78,
+   "consumo_w": 250,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core Ultra 5 235",
+   "precio": 308,
+   "socket": "LGA1851",
+   "potencia": 64,
+   "consumo_w": 121,
+   "potencia_fuente": "estimada"
+  },
+  {
+   "nombre": "Core Ultra 7 265K",
+   "precio": 348,
+   "socket": "LGA1851",
+   "potencia": 70,
+   "consumo_w": 250,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core Ultra 9 285K",
+   "precio": 399,
+   "socket": "LGA1851",
+   "potencia": 72,
+   "consumo_w": 250,
+   "potencia_fuente": "Tom's Hardware, 1080p, nov 2026"
+  },
+  {
+   "nombre": "Core i3-8100",
+   "precio": 45,
+   "potencia": 30,
+   "socket": "LGA1151",
+   "consumo_w": 75,
+   "estimado": true
+  },
+  {
+   "nombre": "Core i3-9100F",
+   "precio": 50,
+   "potencia": 31,
+   "socket": "LGA1151",
+   "consumo_w": 75,
+   "estimado": true,
+   "aviso": "Las placas H310 y B360 de stock viejo pueden necesitar actualizar la BIOS para los procesadores de 9.ª generación."
+  },
+  {
+   "nombre": "Core i5-8400",
+   "precio": 55,
+   "potencia": 36,
+   "socket": "LGA1151",
+   "consumo_w": 80,
+   "estimado": true
+  },
+  {
+   "nombre": "Core i5-9400F",
+   "precio": 60,
+   "potencia": 38,
+   "socket": "LGA1151",
+   "consumo_w": 80,
+   "estimado": true,
+   "aviso": "Las placas H310 y B360 de stock viejo pueden necesitar actualizar la BIOS para los procesadores de 9.ª generación."
+  },
+  {
+   "nombre": "Core i5-9600K",
+   "precio": 75,
+   "potencia": 41,
+   "socket": "LGA1151",
+   "consumo_w": 120,
+   "estimado": true,
+   "aviso": "Las placas H310 y B360 de stock viejo pueden necesitar actualizar la BIOS para los procesadores de 9.ª generación."
+  },
+  {
+   "nombre": "Core i7-8700",
+   "precio": 90,
+   "potencia": 41,
+   "socket": "LGA1151",
+   "consumo_w": 130,
+   "estimado": true
+  },
+  {
+   "nombre": "Core i7-9700K",
+   "precio": 120,
+   "potencia": 44,
+   "socket": "LGA1151",
+   "consumo_w": 140,
+   "estimado": true,
+   "aviso": "Las placas H310 y B360 de stock viejo pueden necesitar actualizar la BIOS para los procesadores de 9.ª generación."
+  },
+  {
+   "nombre": "Core i9-9900K",
+   "precio": 160,
+   "potencia": 49,
+   "socket": "LGA1151",
+   "consumo_w": 170,
+   "estimado": true,
+   "aviso": "Las placas H310 y B360 de stock viejo pueden necesitar actualizar la BIOS para los procesadores de 9.ª generación."
+  },
+  {
+   "nombre": "Core i3-10100F",
+   "precio": 60,
+   "potencia": 36,
+   "socket": "LGA1200",
+   "consumo_w": 90,
+   "estimado": true
+  },
+  {
+   "nombre": "Core i5-10400F",
+   "precio": 85,
+   "potencia": 44,
+   "socket": "LGA1200",
+   "consumo_w": 134,
+   "estimado": true
+  },
+  {
+   "nombre": "Core i5-10600K",
+   "precio": 110,
+   "potencia": 48,
+   "socket": "LGA1200",
+   "consumo_w": 182,
+   "estimado": true
+  },
+  {
+   "nombre": "Core i7-10700",
+   "precio": 150,
+   "potencia": 49,
+   "socket": "LGA1200",
+   "consumo_w": 160,
+   "estimado": true
+  },
+  {
+   "nombre": "Core i7-10700K",
+   "precio": 160,
+   "potencia": 51,
+   "socket": "LGA1200",
+   "consumo_w": 229,
+   "estimado": true
+  },
+  {
+   "nombre": "Core i5-11400F",
+   "precio": 110,
+   "potencia": 50,
+   "socket": "LGA1200",
+   "consumo_w": 154,
+   "estimado": true,
+   "aviso": "Con placas serie 400 (H410, B460, Z490) hay que actualizar la BIOS para los procesadores de 11.ª generación."
+  },
+  {
+   "nombre": "Core i5-11600K",
+   "precio": 140,
+   "potencia": 55,
+   "socket": "LGA1200",
+   "consumo_w": 182,
+   "estimado": true,
+   "aviso": "Con placas serie 400 (H410, B460, Z490) hay que actualizar la BIOS para los procesadores de 11.ª generación."
+  },
+  {
+   "nombre": "Core i7-11700K",
+   "precio": 190,
+   "potencia": 56,
+   "socket": "LGA1200",
+   "consumo_w": 251,
+   "estimado": true,
+   "aviso": "Con placas serie 400 (H410, B460, Z490) hay que actualizar la BIOS para los procesadores de 11.ª generación."
+  },
+  {
+   "nombre": "Ryzen 5 1600",
+   "precio": 55,
+   "potencia": 32,
+   "socket": "AM4",
+   "consumo_w": 88,
+   "estimado": true
+  },
+  {
+   "nombre": "Ryzen 5 2600",
+   "precio": 65,
+   "potencia": 37,
+   "socket": "AM4",
+   "consumo_w": 88,
+   "estimado": true
+  },
+  {
+   "nombre": "Ryzen 5 2600X",
+   "precio": 70,
+   "potencia": 39,
+   "socket": "AM4",
+   "consumo_w": 128,
+   "estimado": true
+  },
+  {
+   "nombre": "Ryzen 7 2700X",
+   "precio": 90,
+   "potencia": 41,
+   "socket": "AM4",
+   "consumo_w": 142,
+   "estimado": true
+  },
+  {
+   "nombre": "Ryzen 3 3100",
+   "precio": 70,
+   "potencia": 37,
+   "socket": "AM4",
+   "consumo_w": 88,
+   "estimado": true
+  },
+  {
+   "nombre": "Ryzen 3 3300X",
+   "precio": 90,
+   "potencia": 42,
+   "socket": "AM4",
+   "consumo_w": 88,
+   "estimado": true
+  },
+  {
+   "nombre": "Ryzen 5 3600",
+   "precio": 85,
+   "potencia": 45,
+   "socket": "AM4",
+   "consumo_w": 88,
+   "estimado": true
+  },
+  {
+   "nombre": "Ryzen 5 3600X",
+   "precio": 95,
+   "potencia": 47,
+   "socket": "AM4",
+   "consumo_w": 128,
+   "estimado": true
+  },
+  {
+   "nombre": "Ryzen 7 3700X",
+   "precio": 120,
+   "potencia": 48,
+   "socket": "AM4",
+   "consumo_w": 88,
+   "estimado": true
+  },
+  {
+   "nombre": "Ryzen 9 3900X",
+   "precio": 190,
+   "potencia": 52,
+   "socket": "AM4",
+   "consumo_w": 142,
+   "estimado": true
+  },
+  {
+   "nombre": "Ryzen 5 4500",
+   "precio": 70,
+   "potencia": 45,
+   "socket": "AM4",
+   "consumo_w": 88,
+   "estimado": true,
+   "aviso": "Con placas A320, B350 o B450 revisa que la BIOS sea compatible con este procesador. Las placas B550 no tienen ese problema."
+  }
+ ],
+ "graficas": [
+  {
+   "nombre": "Arc A380",
+   "precio": 159,
+   "potencia": 14,
+   "tgp_w": 75,
+   "vram_gb": 6,
+   "potencia_fuente": "estimada",
+   "fps_ref": [
+    24.9,
+    16.6,
+    6.3
+   ],
+   "fps_ref_estimado": true
+  },
+  {
+   "nombre": "Arc A750",
+   "precio": 209,
+   "potencia": 32,
+   "tgp_w": 225,
+   "vram_gb": 8,
+   "potencia_fuente": "estimada",
+   "fps_ref": [
+    57.0,
+    38.0,
+    14.4
+   ],
+   "fps_ref_estimado": true
+  },
+  {
+   "nombre": "Arc A770 16 GB",
+   "precio": 399,
+   "potencia": 35,
+   "tgp_w": 225,
+   "vram_gb": 16,
+   "potencia_fuente": "estimada",
+   "fps_ref": [
+    62.2,
+    41.5,
+    15.8
+   ],
+   "fps_ref_estimado": true
+  },
+  {
+   "nombre": "Arc B570",
+   "precio": 289,
+   "potencia": 37,
+   "tgp_w": 150,
+   "vram_gb": 10,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    63.5,
+    44.3,
+    19.6
+   ]
+  },
+  {
+   "nombre": "RTX 5050",
+   "precio": 419,
+   "potencia": 38,
+   "tgp_w": 130,
+   "vram_gb": 8,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    69.3,
+    45.2,
+    17.0
+   ]
+  },
+  {
+   "nombre": "RX 7600",
+   "precio": 339,
+   "potencia": 38,
+   "tgp_w": 165,
+   "vram_gb": 8,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    69.9,
+    45.4,
+    18.4
+   ]
+  },
+  {
+   "nombre": "RTX 4060",
+   "precio": 530,
+   "potencia": 40,
+   "tgp_w": 115,
+   "vram_gb": 8,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    71.5,
+    47.6,
+    17.4
+   ]
+  },
+  {
+   "nombre": "RX 7600 XT",
+   "precio": 695,
+   "potencia": 42,
+   "tgp_w": 190,
+   "vram_gb": 16,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref_nota": "1080p corregido: el dato publicado (102,1) no es coherente con su 1440p",
+   "fps_ref": [
+    75.3,
+    50.2,
+    25.5
+   ]
+  },
+  {
+   "nombre": "RTX 5060",
+   "precio": 449,
+   "potencia": 50,
+   "tgp_w": 145,
+   "vram_gb": 8,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    88.5,
+    59.8,
+    21.8
+   ]
+  },
+  {
+   "nombre": "RX 9060 XT 8 GB",
+   "precio": 459,
+   "potencia": 53,
+   "tgp_w": 150,
+   "vram_gb": 8,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    93.2,
+    62.5,
+    29.7
+   ]
+  },
+  {
+   "nombre": "RTX 4060 Ti 8 GB",
+   "precio": 599,
+   "potencia": 50,
+   "tgp_w": 160,
+   "vram_gb": 8,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    88.0,
+    58.9,
+    23.9
+   ]
+  },
+  {
+   "nombre": "RTX 5060 Ti 8 GB",
+   "precio": 529,
+   "potencia": 58,
+   "tgp_w": 180,
+   "vram_gb": 8,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    100.4,
+    68.6,
+    28.1
+   ]
+  },
+  {
+   "nombre": "RX 9060 XT 16 GB",
+   "precio": 599,
+   "potencia": 57,
+   "tgp_w": 160,
+   "vram_gb": 16,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    98.3,
+    67.3,
+    35.2
+   ]
+  },
+  {
+   "nombre": "RTX 5060 Ti 16 GB",
+   "precio": 765,
+   "potencia": 62,
+   "tgp_w": 180,
+   "vram_gb": 16,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    105.2,
+    73.4,
+    40.2
+   ]
+  },
+  {
+   "nombre": "RX 7700 XT",
+   "precio": 749,
+   "potencia": 61,
+   "tgp_w": 245,
+   "vram_gb": 12,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    102.9,
+    72.7,
+    38.0
+   ]
+  },
+  {
+   "nombre": "RTX 4070",
+   "precio": 819,
+   "potencia": 66,
+   "tgp_w": 200,
+   "vram_gb": 12,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    111.5,
+    77.8,
+    41.3
+   ]
+  },
+  {
+   "nombre": "RX 7800 XT",
+   "precio": 798,
+   "potencia": 71,
+   "tgp_w": 263,
+   "vram_gb": 16,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    118.4,
+    84.7,
+    45.1
+   ]
+  },
+  {
+   "nombre": "RX 9070 GRE",
+   "precio": 599,
+   "potencia": 73,
+   "tgp_w": 220,
+   "vram_gb": 16,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    120.6,
+    86.6,
+    46.3
+   ]
+  },
+  {
+   "nombre": "RTX 4070 Super",
+   "precio": 969,
+   "potencia": 77,
+   "tgp_w": 220,
+   "vram_gb": 12,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    126.7,
+    91.2,
+    49.2
+   ]
+  },
+  {
+   "nombre": "RTX 5070",
+   "precio": 869,
+   "potencia": 81,
+   "tgp_w": 250,
+   "vram_gb": 12,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    132.6,
+    96.4,
+    54.3
+   ]
+  },
+  {
+   "nombre": "RX 9070",
+   "precio": 699,
+   "potencia": 88,
+   "tgp_w": 220,
+   "vram_gb": 16,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    140.9,
+    104.0,
+    57.7
+   ]
+  },
+  {
+   "nombre": "RTX 4070 Ti",
+   "precio": 1125,
+   "potencia": 83,
+   "tgp_w": 285,
+   "vram_gb": 12,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    135.1,
+    97.9,
+    53.9
+   ]
+  },
+  {
+   "nombre": "RTX 4070 Ti Super",
+   "precio": 1435,
+   "potencia": 88,
+   "tgp_w": 285,
+   "vram_gb": 16,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    141.2,
+    104.0,
+    58.5
+   ]
+  },
+  {
+   "nombre": "RX 7900 XT",
+   "precio": 1195,
+   "potencia": 91,
+   "tgp_w": 315,
+   "vram_gb": 20,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    145.4,
+    108.0,
+    59.8
+   ]
+  },
+  {
+   "nombre": "RX 9070 XT",
+   "precio": 869,
+   "potencia": 98,
+   "tgp_w": 304,
+   "vram_gb": 16,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    156.6,
+    116.5,
+    65.8
+   ]
+  },
+  {
+   "nombre": "RTX 5070 Ti",
+   "precio": 1229,
+   "potencia": 98,
+   "tgp_w": 300,
+   "vram_gb": 16,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    155.4,
+    116.8,
+    68.6
+   ]
+  },
+  {
+   "nombre": "RTX 4080",
+   "precio": 1249,
+   "potencia": 99,
+   "tgp_w": 320,
+   "vram_gb": 16,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    157.3,
+    117.5,
+    67.5
+   ]
+  },
+  {
+   "nombre": "RTX 4080 Super",
+   "precio": 1644,
+   "potencia": 100,
+   "tgp_w": 320,
+   "vram_gb": 16,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    158.9,
+    118.6,
+    69.4
+   ]
+  },
+  {
+   "nombre": "RTX 5080",
+   "precio": 1699,
+   "potencia": 108,
+   "tgp_w": 360,
+   "vram_gb": 16,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    166.9,
+    128.3,
+    77.4
+   ]
+  },
+  {
+   "nombre": "RTX 4090",
+   "precio": 4450,
+   "potencia": 121,
+   "tgp_w": 450,
+   "vram_gb": 24,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    183.6,
+    143.4,
+    89.1
+   ]
+  },
+  {
+   "nombre": "RTX 5090",
+   "precio": 8477,
+   "potencia": 141,
+   "tgp_w": 575,
+   "vram_gb": 32,
+   "potencia_fuente": "Tom's Hardware, 1440p, jun 2026",
+   "fps_ref": [
+    203.8,
+    167.3,
+    110.8
+   ]
+  },
+  {
+   "nombre": "GTX 1050",
+   "precio": 40,
+   "potencia": 6,
+   "tgp_w": 75,
+   "estimado": true,
+   "fps_ref": [
+    13.2,
+    7.1,
+    2.5
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 2
+  },
+  {
+   "nombre": "GTX 1050 Ti 4 GB",
+   "precio": 55,
+   "potencia": 8,
+   "tgp_w": 75,
+   "estimado": true,
+   "fps_ref": [
+    17.4,
+    9.4,
+    3.3
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 4
+  },
+  {
+   "nombre": "GTX 1060 3 GB",
+   "precio": 55,
+   "potencia": 11,
+   "tgp_w": 120,
+   "estimado": true,
+   "fps_ref": [
+    24.1,
+    13.0,
+    4.5
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 3
+  },
+  {
+   "nombre": "GTX 1060 6 GB",
+   "precio": 70,
+   "potencia": 15,
+   "tgp_w": 120,
+   "estimado": true,
+   "fps_ref": [
+    28.7,
+    17.6,
+    7.4
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 6
+  },
+  {
+   "nombre": "GTX 1070 8 GB",
+   "precio": 100,
+   "potencia": 20,
+   "tgp_w": 150,
+   "estimado": true,
+   "fps_ref": [
+    39.7,
+    24.3,
+    10.2
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "GTX 1070 Ti 8 GB",
+   "precio": 115,
+   "potencia": 23,
+   "tgp_w": 180,
+   "estimado": true,
+   "fps_ref": [
+    45.3,
+    27.7,
+    11.6
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "GTX 1080 8 GB",
+   "precio": 125,
+   "potencia": 25,
+   "tgp_w": 180,
+   "estimado": true,
+   "fps_ref": [
+    48.9,
+    30.0,
+    12.6
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "GTX 1080 Ti 11 GB",
+   "precio": 175,
+   "potencia": 33,
+   "tgp_w": 250,
+   "estimado": true,
+   "fps_ref": [
+    62.6,
+    39.5,
+    16.6
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 11
+  },
+  {
+   "nombre": "RX 550 4 GB",
+   "precio": 45,
+   "potencia": 4,
+   "tgp_w": 50,
+   "estimado": true,
+   "fps_ref": [
+    8.7,
+    4.7,
+    1.6
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 4
+  },
+  {
+   "nombre": "RX 560 4 GB",
+   "precio": 55,
+   "potencia": 6,
+   "tgp_w": 75,
+   "estimado": true,
+   "fps_ref": [
+    13.5,
+    7.3,
+    2.6
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 4
+  },
+  {
+   "nombre": "RX 570 4 GB",
+   "precio": 55,
+   "potencia": 12,
+   "tgp_w": 150,
+   "estimado": true,
+   "fps_ref": [
+    27.3,
+    14.7,
+    5.1
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 4
+  },
+  {
+   "nombre": "RX 580 8 GB",
+   "precio": 75,
+   "potencia": 17,
+   "tgp_w": 185,
+   "estimado": true,
+   "fps_ref": [
+    33.5,
+    20.5,
+    8.6
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "RX 590 8 GB",
+   "precio": 90,
+   "potencia": 18,
+   "tgp_w": 175,
+   "estimado": true,
+   "fps_ref": [
+    35.1,
+    21.5,
+    9.0
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "RX Vega 56 8 GB",
+   "precio": 100,
+   "potencia": 24,
+   "tgp_w": 210,
+   "estimado": true,
+   "fps_ref": [
+    46.2,
+    28.3,
+    11.9
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "RX Vega 64 8 GB",
+   "precio": 120,
+   "potencia": 27,
+   "tgp_w": 295,
+   "estimado": true,
+   "fps_ref": [
+    52.4,
+    32.1,
+    13.5
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Puntaje de la tabla 2020-2021 de Tom's Hardware (un solo número por tarjeta) convertido a FPS con tarjetas que están en las dos tablas. Estimado.",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "GTX 1650 4 GB",
+   "precio": 110,
+   "potencia": 12,
+   "tgp_w": 75,
+   "estimado": true,
+   "fps_ref": [
+    24.7,
+    13.8,
+    4.8
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Tabla 2022-2024 de Tom's Hardware pasada a la escala actual con la RTX 3050. El 1440p no está publicado: estimado. El 4K es estimado.",
+   "vram_gb": 4
+  },
+  {
+   "nombre": "GTX 1650 Super 4 GB",
+   "precio": 130,
+   "potencia": 14,
+   "tgp_w": 100,
+   "estimado": true,
+   "fps_ref": [
+    29.1,
+    16.4,
+    5.7
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Tabla 2022-2024 de Tom's Hardware pasada a la escala actual con la RTX 3050. El 4K es estimado.",
+   "vram_gb": 4
+  },
+  {
+   "nombre": "GTX 1660 6 GB",
+   "precio": 130,
+   "potencia": 20,
+   "tgp_w": 120,
+   "estimado": true,
+   "fps_ref": [
+    36.6,
+    23.5,
+    9.9
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Tabla 2022-2024 de Tom's Hardware pasada a la escala actual con la RTX 3050. El 4K es estimado.",
+   "vram_gb": 6
+  },
+  {
+   "nombre": "GTX 1660 Super 6 GB",
+   "precio": 150,
+   "potencia": 22,
+   "tgp_w": 125,
+   "estimado": true,
+   "fps_ref": [
+    40.2,
+    25.8,
+    10.8
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Tabla 2022-2024 de Tom's Hardware pasada a la escala actual con la RTX 3050. El 4K es estimado.",
+   "vram_gb": 6
+  },
+  {
+   "nombre": "RTX 2060 6 GB",
+   "precio": 160,
+   "potencia": 26,
+   "tgp_w": 160,
+   "estimado": true,
+   "fps_ref": [
+    47.7,
+    31.0,
+    13.0
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Tabla 2022-2024 de Tom's Hardware pasada a la escala actual con la RTX 3050. El 4K es estimado.",
+   "vram_gb": 6
+  },
+  {
+   "nombre": "RTX 2060 Super 8 GB",
+   "precio": 190,
+   "potencia": 32,
+   "tgp_w": 175,
+   "estimado": true,
+   "fps_ref": [
+    56.3,
+    37.4,
+    15.7
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Tabla 2022-2024 de Tom's Hardware pasada a la escala actual con la RTX 3050. El 4K es estimado.",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "RTX 2070 8 GB",
+   "precio": 190,
+   "potencia": 34,
+   "tgp_w": 175,
+   "estimado": true,
+   "fps_ref": [
+    60.0,
+    40.1,
+    16.8
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Tabla 2022-2024 de Tom's Hardware pasada a la escala actual con la RTX 3050. El 4K es estimado.",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "RX 5500 XT 8 GB",
+   "precio": 100,
+   "potencia": 18,
+   "tgp_w": 130,
+   "estimado": true,
+   "fps_ref": [
+    34.1,
+    21.8,
+    9.2
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Tabla 2022-2024 de Tom's Hardware pasada a la escala actual con la RTX 3050. El 4K es estimado.",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "RX 5600 XT 6 GB",
+   "precio": 130,
+   "potencia": 27,
+   "tgp_w": 150,
+   "estimado": true,
+   "fps_ref": [
+    49.7,
+    32.5,
+    13.7
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Tabla 2022-2024 de Tom's Hardware pasada a la escala actual con la RTX 3050. El 4K es estimado.",
+   "vram_gb": 6
+  },
+  {
+   "nombre": "RX 5700 XT 8 GB",
+   "precio": 170,
+   "potencia": 35,
+   "tgp_w": 225,
+   "estimado": true,
+   "fps_ref": [
+    63.0,
+    41.1,
+    17.3
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Tabla 2022-2024 de Tom's Hardware pasada a la escala actual con la RTX 3050. El 4K es estimado.",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "RX 6400 4 GB",
+   "precio": 120,
+   "potencia": 10,
+   "tgp_w": 53,
+   "estimado": true,
+   "fps_ref": [
+    20.7,
+    11.6,
+    4.1
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Tabla 2022-2024 de Tom's Hardware pasada a la escala actual con la RTX 3050. El 1440p no está publicado: estimado. El 4K es estimado.",
+   "vram_gb": 4
+  },
+  {
+   "nombre": "RX 6500 XT 4 GB",
+   "precio": 140,
+   "potencia": 12,
+   "tgp_w": 107,
+   "estimado": true,
+   "fps_ref": [
+    26.3,
+    13.9,
+    4.9
+   ],
+   "fps_ref_estimado": true,
+   "fps_ref_nota": "Tabla 2022-2024 de Tom's Hardware pasada a la escala actual con la RTX 3050. El 4K es estimado.",
+   "vram_gb": 4
+  },
+  {
+   "nombre": "RTX 3050 8 GB",
+   "precio": 180,
+   "potencia": 25,
+   "tgp_w": 130,
+   "estimado": true,
+   "fps_ref": [
+    44.6,
+    29.8,
+    12.6
+   ],
+   "fps_ref_nota": "Tabla actual de Tom's Hardware (11 juegos, Ultra).",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "RTX 3060 12 GB",
+   "precio": 270,
+   "potencia": 35,
+   "tgp_w": 170,
+   "estimado": true,
+   "fps_ref": [
+    61.5,
+    41.9,
+    22.2
+   ],
+   "fps_ref_nota": "Tabla actual de Tom's Hardware (11 juegos, Ultra).",
+   "vram_gb": 12
+  },
+  {
+   "nombre": "RTX 3060 Ti 8 GB",
+   "precio": 320,
+   "potencia": 43,
+   "tgp_w": 200,
+   "estimado": true,
+   "fps_ref": [
+    74.2,
+    51.0,
+    19.4
+   ],
+   "fps_ref_nota": "Tabla actual de Tom's Hardware (11 juegos, Ultra).",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "RX 6600 8 GB",
+   "precio": 200,
+   "potencia": 27,
+   "tgp_w": 132,
+   "estimado": true,
+   "fps_ref": [
+    51.9,
+    32.2,
+    14.5
+   ],
+   "fps_ref_nota": "Tabla actual de Tom's Hardware. El 1440p publicado (24,8) no es coherente con su 1080p: se corrige con la proporción de la RX 6600 XT (0,65).",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "RX 6600 XT 8 GB",
+   "precio": 230,
+   "potencia": 34,
+   "tgp_w": 160,
+   "estimado": true,
+   "fps_ref": [
+    62.7,
+    40.7,
+    17.3
+   ],
+   "fps_ref_nota": "Tabla actual de Tom's Hardware (11 juegos, Ultra).",
+   "vram_gb": 8
+  },
+  {
+   "nombre": "RX 6650 XT 8 GB",
+   "precio": 240,
+   "potencia": 32,
+   "tgp_w": 180,
+   "estimado": true,
+   "fps_ref": [
+    64.3,
+    38.0,
+    19.0
+   ],
+   "fps_ref_nota": "Tabla actual de Tom's Hardware (11 juegos, Ultra).",
+   "vram_gb": 8
+  }
+ ],
+ "ram": [
+  {
+   "nombre": "8 GB DDR4-3200 Kingston Fury Beast (1x8)",
+   "precio": 70,
+   "potencia": 35,
+   "tipo": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "16 GB DDR4-3200 Corsair Vengeance LPX (2x8)",
+   "precio": 130,
+   "potencia": 80,
+   "tipo": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "32 GB DDR4-3200 PNY (2x16)",
+   "precio": 229.99,
+   "potencia": 100,
+   "tipo": "DDR4"
+  },
+  {
+   "nombre": "32 GB DDR4-3600 G.Skill Ripjaws V (2x16)",
+   "precio": 250,
+   "potencia": 100,
+   "tipo": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "64 GB DDR4-3200 Kingston Fury Beast (2x32)",
+   "precio": 480,
+   "potencia": 100,
+   "tipo": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "16 GB DDR5-6000 Kingston Fury Beast (2x8)",
+   "precio": 250,
+   "potencia": 82,
+   "tipo": "DDR5",
+   "estimado": true
+  },
+  {
+   "nombre": "32 GB DDR5-6000 TeamGroup T-Force Vulcan (2x16)",
+   "precio": 439,
+   "potencia": 100,
+   "tipo": "DDR5",
+   "estimado": true
+  },
+  {
+   "nombre": "32 GB DDR5-6000 G.Skill Ripjaws S5 (2x16)",
+   "precio": 459,
+   "potencia": 100,
+   "tipo": "DDR5",
+   "estimado": true
+  },
+  {
+   "nombre": "32 GB DDR5-6000 Corsair Vengeance RS (2x16)",
+   "precio": 484.99,
+   "potencia": 100,
+   "tipo": "DDR5"
+  },
+  {
+   "nombre": "64 GB DDR5-6000 Corsair Vengeance (2x32)",
+   "precio": 947,
+   "potencia": 100,
+   "tipo": "DDR5",
+   "estimado": true
+  },
+  {
+   "nombre": "96 GB DDR5-6000 Corsair Vengeance (2x48)",
+   "precio": 2049,
+   "potencia": 100,
+   "tipo": "DDR5",
+   "estimado": true
+  },
+  {
+   "nombre": "4 GB DDR4-2400 Kingston ValueRAM (1x4)",
+   "precio": 15,
+   "potencia": 10,
+   "tipo": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "8 GB DDR4-2666 Kingston ValueRAM (1x8)",
+   "precio": 25,
+   "potencia": 30,
+   "tipo": "DDR4",
+   "estimado": true
+  },
+  {
+   "nombre": "16 GB DDR4-2666 Crucial (2x8)",
+   "precio": 50,
+   "potencia": 70,
+   "tipo": "DDR4",
+   "estimado": true
+  }
+ ],
+ "almacenamiento": [
+  {
+   "nombre": "HDD 1 TB Seagate BarraCuda",
+   "precio": 60,
+   "potencia": 20,
+   "estimado": true
+  },
+  {
+   "nombre": "SSD SATA 500 GB Crucial MX500",
+   "precio": 80,
+   "potencia": 70,
+   "estimado": true
+  },
+  {
+   "nombre": "SSD NVMe 1 TB TeamGroup MP33 (PCIe 3.0)",
+   "precio": 149,
+   "potencia": 85
+  },
+  {
+   "nombre": "SSD NVMe 1 TB Silicon Power UD90 (PCIe 4.0)",
+   "precio": 150,
+   "potencia": 95
+  },
+  {
+   "nombre": "SSD NVMe 1 TB Samsung 990 Evo Plus",
+   "precio": 237,
+   "potencia": 95
+  },
+  {
+   "nombre": "SSD NVMe 1 TB WD Black SN850X",
+   "precio": 247,
+   "potencia": 95
+  },
+  {
+   "nombre": "SSD NVMe 1 TB Samsung 990 Pro",
+   "precio": 259,
+   "potencia": 95
+  },
+  {
+   "nombre": "SSD NVMe 1 TB Crucial T710 (PCIe 5.0)",
+   "precio": 263,
+   "potencia": 100
+  },
+  {
+   "nombre": "SSD NVMe 1 TB Samsung 9100 Pro (PCIe 5.0)",
+   "precio": 269,
+   "potencia": 100
+  },
+  {
+   "nombre": "SSD NVMe 1 TB WD Black SN8100 (PCIe 5.0)",
+   "precio": 269,
+   "potencia": 100
+  },
+  {
+   "nombre": "SSD NVMe 1 TB Crucial T705 (PCIe 5.0)",
+   "precio": 279,
+   "potencia": 100
+  },
+  {
+   "nombre": "SSD NVMe 2 TB Silicon Power UD90 (PCIe 4.0)",
+   "precio": 245,
+   "potencia": 95
+  },
+  {
+   "nombre": "SSD NVMe 2 TB TeamGroup MP33 (PCIe 3.0)",
+   "precio": 249,
+   "potencia": 85
+  },
+  {
+   "nombre": "SSD NVMe 2 TB Crucial T705 (PCIe 5.0)",
+   "precio": 399,
+   "potencia": 100
+  },
+  {
+   "nombre": "SSD NVMe 2 TB Crucial T710 (PCIe 5.0)",
+   "precio": 400,
+   "potencia": 100
+  },
+  {
+   "nombre": "SSD NVMe 2 TB Samsung 990 Pro",
+   "precio": 409,
+   "potencia": 95
+  },
+  {
+   "nombre": "SSD NVMe 2 TB Samsung 9100 Pro (PCIe 5.0)",
+   "precio": 409,
+   "potencia": 100
+  },
+  {
+   "nombre": "SSD NVMe 2 TB WD Black SN850X",
+   "precio": 439,
+   "potencia": 95
+  },
+  {
+   "nombre": "SSD NVMe 2 TB WD Black SN8100 (PCIe 5.0)",
+   "precio": 479,
+   "potencia": 100
+  },
+  {
+   "nombre": "SSD NVMe 4 TB Corsair MP600 Core XT",
+   "precio": 579,
+   "potencia": 90
+  },
+  {
+   "nombre": "SSD NVMe 4 TB Crucial T705 (PCIe 5.0)",
+   "precio": 634,
+   "potencia": 100
+  },
+  {
+   "nombre": "SSD NVMe 4 TB Samsung 990 Evo Plus",
+   "precio": 699,
+   "potencia": 95
+  },
+  {
+   "nombre": "SSD NVMe 4 TB WD Black SN850X",
+   "precio": 789,
+   "potencia": 95
+  },
+  {
+   "nombre": "SSD NVMe 4 TB Samsung 990 Pro",
+   "precio": 799,
+   "potencia": 95
+  },
+  {
+   "nombre": "HDD 500 GB Western Digital Blue",
+   "precio": 30,
+   "potencia": 15,
+   "estimado": true
+  },
+  {
+   "nombre": "SSD SATA 240 GB Kingston A400",
+   "precio": 22,
+   "potencia": 55,
+   "estimado": true
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "450 W Cooler Master MWE Bronze",
+   "precio": 45,
+   "vatios": 450,
+   "estimado": true
+  },
+  {
+   "nombre": "500 W Thermaltake Smart (80+ White)",
+   "precio": 39.99,
+   "vatios": 500,
+   "basica": true
+  },
+  {
+   "nombre": "650 W MSI MAG A650BN (80+ Bronze)",
+   "precio": 65,
+   "vatios": 650,
+   "estimado": true
+  },
+  {
+   "nombre": "700 W Thermaltake Smart (80+ White)",
+   "precio": 54.99,
+   "vatios": 700,
+   "basica": true
+  },
+  {
+   "nombre": "650 W Corsair CX650F RGB (80+ Bronze)",
+   "precio": 79.99,
+   "vatios": 650
+  },
+  {
+   "nombre": "650 W EVGA SuperNOVA G+ (80+ Gold)",
+   "precio": 99.99,
+   "vatios": 650
+  },
+  {
+   "nombre": "750 W Corsair CX750M (80+ Bronze)",
+   "precio": 99.99,
+   "vatios": 750
+  },
+  {
+   "nombre": "750 W NZXT C750 (80+ Gold)",
+   "precio": 110.99,
+   "vatios": 750
+  },
+  {
+   "nombre": "750 W Corsair RM750 2021 (80+ Gold)",
+   "precio": 116.99,
+   "vatios": 750
+  },
+  {
+   "nombre": "850 W Corsair RM850e (80+ Gold)",
+   "precio": 130,
+   "vatios": 850,
+   "estimado": true
+  },
+  {
+   "nombre": "750 W EVGA SuperNOVA G5 (80+ Gold)",
+   "precio": 134.99,
+   "vatios": 750
+  },
+  {
+   "nombre": "850 W NZXT C850 (80+ Gold)",
+   "precio": 139.99,
+   "vatios": 850
+  },
+  {
+   "nombre": "850 W Seasonic Focus GX-850 (80+ Gold)",
+   "precio": 140,
+   "vatios": 850,
+   "estimado": true
+  },
+  {
+   "nombre": "750 W Corsair RM750x White (80+ Gold)",
+   "precio": 144.99,
+   "vatios": 750
+  },
+  {
+   "nombre": "1000 W Corsair RM1000x (80+ Gold)",
+   "precio": 151.99,
+   "vatios": 1000
+  },
+  {
+   "nombre": "850 W EVGA SuperNOVA GA (80+ Gold)",
+   "precio": 159.99,
+   "vatios": 850
+  },
+  {
+   "nombre": "1200 W Corsair HX1200 (80+ Platinum)",
+   "precio": 235.99,
+   "vatios": 1200
+  },
+  {
+   "nombre": "1500 W Corsair HX1500i (80+ Platinum)",
+   "precio": 330,
+   "vatios": 1500,
+   "estimado": true
+  },
+  {
+   "nombre": "400 W EVGA 400 N1 (80+ White)",
+   "precio": 30,
+   "vatios": 400,
+   "basica": true,
+   "estimado": true
+  },
+  {
+   "nombre": "450 W Corsair CV450 (80+ Bronze)",
+   "precio": 40,
+   "vatios": 450,
+   "estimado": true
+  }
+ ],
+ "refrigeracion": [
+  {
+   "nombre": "Aire: Thermalright Assassin X 120 SE",
+   "precio": 20,
+   "capacidad": 180,
+   "tipo": "aire",
+   "estimado": true
+  },
+  {
+   "nombre": "Aire: DeepCool AK400",
+   "precio": 30,
+   "capacidad": 200,
+   "tipo": "aire",
+   "estimado": true
+  },
+  {
+   "nombre": "Aire: Cooler Master Hyper 212",
+   "precio": 35,
+   "capacidad": 150,
+   "tipo": "aire",
+   "estimado": true
+  },
+  {
+   "nombre": "Aire: Thermalright Peerless Assassin 120 SE",
+   "precio": 40,
+   "capacidad": 230,
+   "tipo": "aire",
+   "estimado": true
+  },
+  {
+   "nombre": "Aire: DeepCool AK620",
+   "precio": 65,
+   "capacidad": 250,
+   "tipo": "aire",
+   "estimado": true
+  },
+  {
+   "nombre": "Aire: Noctua NH-D15",
+   "precio": 110,
+   "capacidad": 250,
+   "tipo": "aire",
+   "estimado": true
+  },
+  {
+   "nombre": "Líquida 240: Arctic Liquid Freezer III 240",
+   "precio": 85,
+   "capacidad": 270,
+   "tipo": "liq",
+   "estimado": true
+  },
+  {
+   "nombre": "Líquida 240: Cooler Master MasterLiquid 240L",
+   "precio": 90,
+   "capacidad": 250,
+   "tipo": "liq",
+   "estimado": true
+  },
+  {
+   "nombre": "Líquida 360: Arctic Liquid Freezer III 360",
+   "precio": 130,
+   "capacidad": 330,
+   "tipo": "liq",
+   "estimado": true
+  },
+  {
+   "nombre": "Líquida 360: Corsair iCUE H150i Elite",
+   "precio": 180,
+   "capacidad": 330,
+   "tipo": "liq",
+   "estimado": true
+  },
+  {
+   "nombre": "Líquida 360: NZXT Kraken Elite 360",
+   "precio": 280,
+   "capacidad": 330,
+   "tipo": "liq",
+   "estimado": true
+  }
+ ],
+ "gabinetes": [
+  {
+   "nombre": "Cooler Master Q300L",
+   "precio": 45,
+   "rgb": false,
+   "estimado": true
+  },
+  {
+   "nombre": "DeepCool CC560",
+   "precio": 55,
+   "rgb": false,
+   "estimado": true
+  },
+  {
+   "nombre": "Montech Air 903 Max",
+   "precio": 70,
+   "rgb": true,
+   "estimado": true
+  },
+  {
+   "nombre": "NZXT H5 Flow",
+   "precio": 95,
+   "rgb": false,
+   "estimado": true
+  },
+  {
+   "nombre": "Fractal Design Pop Air RGB",
+   "precio": 100,
+   "rgb": true,
+   "estimado": true
+  },
+  {
+   "nombre": "Corsair 4000D Airflow",
+   "precio": 105,
+   "rgb": false,
+   "estimado": true
+  },
+  {
+   "nombre": "NZXT H5 Flow RGB",
+   "precio": 110,
+   "rgb": true,
+   "estimado": true
+  },
+  {
+   "nombre": "Lian Li Lancool 216 RGB",
+   "precio": 110,
+   "rgb": true,
+   "estimado": true
+  },
+  {
+   "nombre": "Hyte Y60",
+   "precio": 200,
+   "rgb": true,
+   "estimado": true
+  }
+ ],
+ "juegos": [
+  {
+   "nombre": "7 Days to Die",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Age of Empires II: Definitive Edition",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Age of Empires IV",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Alan Wake 2",
+   "tipo": "juego",
+   "exigencia": 92,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Alan Wake 2 (path tracing)",
+   "tipo": "juego",
+   "exigencia": 230,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Albion Online",
+   "tipo": "juego",
+   "exigencia": 30,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "American Truck Simulator",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Among Us",
+   "tipo": "juego",
+   "exigencia": 8,
+   "ram_gb": 8,
+   "peso_grafica": 0.2,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Anno 1800",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Apex Legends",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "ARC Raiders",
+   "tipo": "juego",
+   "exigencia": 52,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "prueba",
+   "nota_exigencia": "Deducida de una prueba con trazado de rayos, dividida por 1,7 para estimar el juego sin él."
+  },
+  {
+   "nombre": "ARC Raiders (trazado de rayos épico)",
+   "tipo": "juego",
+   "exigencia": 88,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "prueba",
+   "extremo": true,
+   "nota_exigencia": "Deducida de la prueba publicada con trazado de rayos activado (sin dividir por 1,7)."
+  },
+  {
+   "nombre": "Arena Breakout: Infinite",
+   "tipo": "juego",
+   "exigencia": 68,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "ARK: Survival Ascended",
+   "tipo": "juego",
+   "exigencia": 95,
+   "ram_gb": 32,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "ARK: Survival Ascended (Épico 4K)",
+   "tipo": "juego",
+   "exigencia": 140,
+   "ram_gb": 32,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "ARK: Survival Evolved",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Assassin's Creed Mirage",
+   "tipo": "juego",
+   "exigencia": 62,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Assassin's Creed Odyssey",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Assassin's Creed Origins",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Assassin's Creed Shadows",
+   "tipo": "juego",
+   "exigencia": 85,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Assassin's Creed Shadows (RT Ultra)",
+   "tipo": "juego",
+   "exigencia": 125,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Assassin's Creed Valhalla",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Assetto Corsa Competizione",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Assetto Corsa EVO",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Avatar: Frontiers of Pandora",
+   "tipo": "juego",
+   "exigencia": 90,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Avatar: Frontiers of Pandora (Unobtainium)",
+   "tipo": "juego",
+   "exigencia": 175,
+   "ram_gb": 32,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Back 4 Blood",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Balatro",
+   "tipo": "juego",
+   "exigencia": 8,
+   "ram_gb": 8,
+   "peso_grafica": 0.15,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Baldur's Gate 3",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "prueba"
+  },
+  {
+   "nombre": "Batman: Arkham Knight",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 8,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Battlefield 2042",
+   "tipo": "juego",
+   "exigencia": 72,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Battlefield 6",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Battlefield V",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Black Desert Online",
+   "tipo": "juego",
+   "exigencia": 72,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Black Myth: Wukong",
+   "tipo": "juego",
+   "exigencia": 95,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "prueba"
+  },
+  {
+   "nombre": "Black Myth: Wukong (path tracing)",
+   "tipo": "juego",
+   "exigencia": 215,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Borderlands 3",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Borderlands 4",
+   "tipo": "juego",
+   "exigencia": 90,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Brawlhalla",
+   "tipo": "juego",
+   "exigencia": 12,
+   "ram_gb": 8,
+   "peso_grafica": 0.2,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Brotato",
+   "tipo": "juego",
+   "exigencia": 12,
+   "ram_gb": 8,
+   "peso_grafica": 0.2,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Call of Duty Warzone",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Call of Duty: Black Ops 6",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Call of Duty: Black Ops 7",
+   "tipo": "juego",
+   "exigencia": 97,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "prueba",
+   "nota_exigencia": "Deducida de una prueba con trazado de rayos, dividida por 1,7 para estimar el juego sin él."
+  },
+  {
+   "nombre": "Call of Duty: Black Ops 7 (trazado de rayos extremo)",
+   "tipo": "juego",
+   "exigencia": 165,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "prueba",
+   "extremo": true,
+   "nota_exigencia": "Deducida de la prueba publicada con trazado de rayos activado (sin dividir por 1,7)."
+  },
+  {
+   "nombre": "Call of Duty: Modern Warfare III",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Celeste",
+   "tipo": "juego",
+   "exigencia": 8,
+   "ram_gb": 8,
+   "peso_grafica": 0.15,
+   "base": "estimada",
+   "tope_fps": 60
+  },
+  {
+   "nombre": "Cities: Skylines",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Cities: Skylines II",
+   "tipo": "juego",
+   "exigencia": 88,
+   "ram_gb": 32,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Cities: Skylines II (Ultra, ciudad grande)",
+   "tipo": "juego",
+   "exigencia": 120,
+   "ram_gb": 32,
+   "peso_grafica": 0.4,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Civilization VI",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 16,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Civilization VII",
+   "tipo": "juego",
+   "exigencia": 62,
+   "ram_gb": 16,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Clair Obscur: Expedition 33",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Conan Exiles",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Content Warning",
+   "tipo": "juego",
+   "exigencia": 25,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Control",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Control (trazado de rayos alto)",
+   "tipo": "juego",
+   "exigencia": 110,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Counter-Strike 2",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Crusader Kings III",
+   "tipo": "juego",
+   "exigencia": 28,
+   "ram_gb": 16,
+   "peso_grafica": 0.1,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Crysis Remastered",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Crysis Remastered (Puede correr Crysis)",
+   "tipo": "juego",
+   "exigencia": 105,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Cult of the Lamb",
+   "tipo": "juego",
+   "exigencia": 18,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Cuphead",
+   "tipo": "juego",
+   "exigencia": 14,
+   "ram_gb": 8,
+   "peso_grafica": 0.25,
+   "base": "estimada",
+   "tope_fps": 60
+  },
+  {
+   "nombre": "Cyberpunk 2077",
+   "tipo": "juego",
+   "exigencia": 85,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "prueba"
+  },
+  {
+   "nombre": "Cyberpunk 2077 (modo Overdrive, path tracing)",
+   "tipo": "juego",
+   "exigencia": 250,
+   "ram_gb": 32,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Cyberpunk 2077 (trazado de rayos Ultra)",
+   "tipo": "juego",
+   "exigencia": 126,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Dark Souls III",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada",
+   "tope_fps": 60
+  },
+  {
+   "nombre": "Dave the Diver",
+   "tipo": "juego",
+   "exigencia": 22,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "DayZ",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "DCS World",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 32,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Dead by Daylight",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Dead Island 2",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Dead Space",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Deadlock",
+   "tipo": "juego",
+   "exigencia": 58,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Death Stranding",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 8,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Death Stranding 2",
+   "tipo": "juego",
+   "exigencia": 80,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Deep Rock Galactic",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Delta Force",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Destiny 2",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Diablo II: Resurrected",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Diablo IV",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Disco Elysium",
+   "tipo": "juego",
+   "exigencia": 20,
+   "ram_gb": 8,
+   "peso_grafica": 0.25,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Divinity: Original Sin 2",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Don't Starve Together",
+   "tipo": "juego",
+   "exigencia": 12,
+   "ram_gb": 8,
+   "peso_grafica": 0.2,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Doom Eternal",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Doom: The Dark Ages (Ultra Nightmare)",
+   "tipo": "juego",
+   "exigencia": 130,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Dota 2",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Dragon Age: The Veilguard",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Dragon's Dogma 2",
+   "tipo": "juego",
+   "exigencia": 78,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "prueba"
+  },
+  {
+   "nombre": "Dying Light",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Dying Light 2",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "prueba"
+  },
+  {
+   "nombre": "Dying Light 2 (RT máximo)",
+   "tipo": "juego",
+   "exigencia": 105,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Dying Light: The Beast",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "EA Sports FC",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "EA Sports FC 26",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "eFootball",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Elden Ring",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada",
+   "tope_fps": 60
+  },
+  {
+   "nombre": "Elden Ring Nightreign",
+   "tipo": "juego",
+   "exigencia": 58,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada",
+   "tope_fps": 60
+  },
+  {
+   "nombre": "Elite Dangerous",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 16,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Enshrouded",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Escape from Tarkov",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Euro Truck Simulator 2",
+   "tipo": "juego",
+   "exigencia": 30,
+   "ram_gb": 8,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Europa Universalis V",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.2,
+   "base": "estimada"
+  },
+  {
+   "nombre": "F1 24",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "F1 25",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Factorio",
+   "tipo": "juego",
+   "exigencia": 30,
+   "ram_gb": 16,
+   "peso_grafica": 0.15,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Fall Guys",
+   "tipo": "juego",
+   "exigencia": 25,
+   "ram_gb": 8,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Fallout 4",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Fallout 76",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Far Cry 5",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Far Cry 6",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Farming Simulator 25",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Final Fantasy VII Rebirth",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Final Fantasy VII Remake Intergrade",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Final Fantasy XIV",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "prueba"
+  },
+  {
+   "nombre": "Final Fantasy XVI",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Flight Simulator",
+   "tipo": "juego",
+   "exigencia": 90,
+   "ram_gb": 32,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Flight Simulator 2020 (4K Ultra)",
+   "tipo": "juego",
+   "exigencia": 110,
+   "ram_gb": 32,
+   "peso_grafica": 0.5,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Football Manager 2026",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 16,
+   "peso_grafica": 0.15,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Fortnite",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Forza Horizon 4",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Forza Horizon 5",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Forza Horizon 6",
+   "tipo": "juego",
+   "exigencia": 71,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "prueba",
+   "nota_exigencia": "Deducida de una prueba con trazado de rayos, dividida por 1,7 para estimar el juego sin él."
+  },
+  {
+   "nombre": "Forza Horizon 6 (trazado de rayos extremo)",
+   "tipo": "juego",
+   "exigencia": 121,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "prueba",
+   "extremo": true,
+   "nota_exigencia": "Deducida de la prueba publicada con trazado de rayos activado (sin dividir por 1,7)."
+  },
+  {
+   "nombre": "Forza Motorsport",
+   "tipo": "juego",
+   "exigencia": 80,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Forza Motorsport (RT Ultra)",
+   "tipo": "juego",
+   "exigencia": 110,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Frostpunk 2",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Genshin Impact",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Ghost of Tsushima",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Ghost Recon Breakpoint",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Ghostwire: Tokyo (RT máximo)",
+   "tipo": "juego",
+   "exigencia": 100,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "God of War",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "God of War Ragnarök",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Gotham Knights",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Green Hell",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Grim Dawn",
+   "tipo": "juego",
+   "exigencia": 25,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Grounded",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "GTA V",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "GTA V Enhanced",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Guild Wars 2",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Hades",
+   "tipo": "juego",
+   "exigencia": 22,
+   "ram_gb": 8,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Hades II",
+   "tipo": "juego",
+   "exigencia": 28,
+   "ram_gb": 8,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Half-Life 2 RTX",
+   "tipo": "juego",
+   "exigencia": 160,
+   "ram_gb": 8,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Halo Infinite",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Halo: The Master Chief Collection",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Hearthstone",
+   "tipo": "juego",
+   "exigencia": 15,
+   "ram_gb": 8,
+   "peso_grafica": 0.2,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Hearts of Iron IV",
+   "tipo": "juego",
+   "exigencia": 25,
+   "ram_gb": 16,
+   "peso_grafica": 0.1,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Hellblade II (Ultra)",
+   "tipo": "juego",
+   "exigencia": 110,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Helldivers 2",
+   "tipo": "juego",
+   "exigencia": 62,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Hi-Fi Rush",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Hogwarts Legacy",
+   "tipo": "juego",
+   "exigencia": 78,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Hogwarts Legacy (trazado de rayos Ultra)",
+   "tipo": "juego",
+   "exigencia": 140,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Hollow Knight",
+   "tipo": "juego",
+   "exigencia": 12,
+   "ram_gb": 8,
+   "peso_grafica": 0.2,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Hollow Knight: Silksong",
+   "tipo": "juego",
+   "exigencia": 18,
+   "ram_gb": 8,
+   "peso_grafica": 0.25,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Honkai: Star Rail",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Horizon Forbidden West",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Horizon Zero Dawn",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Hunt: Showdown 1896",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Indiana Jones and the Great Circle",
+   "tipo": "juego",
+   "exigencia": 90,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Indiana Jones y el Gran Círculo (path tracing)",
+   "tipo": "juego",
+   "exigencia": 200,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "inZOI",
+   "tipo": "juego",
+   "exigencia": 90,
+   "ram_gb": 32,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "iRacing",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "It Takes Two",
+   "tipo": "juego",
+   "exigencia": 30,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Jurassic World Evolution 3",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Kingdom Come: Deliverance",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 8,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Kingdom Come: Deliverance 2",
+   "tipo": "juego",
+   "exigencia": 88,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "prueba",
+   "nota_exigencia": "Deducida de la prueba publicada."
+  },
+  {
+   "nombre": "Kingdom Come: Deliverance 2 (Experimental)",
+   "tipo": "juego",
+   "exigencia": 110,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Last Epoch",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "League of Legends",
+   "tipo": "juego",
+   "exigencia": 30,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Left 4 Dead 2",
+   "tipo": "juego",
+   "exigencia": 20,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Lego Star Wars: The Skywalker Saga",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Lethal Company",
+   "tipo": "juego",
+   "exigencia": 25,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Lies of P",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Lost Ark",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Madden NFL 26",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Mafia: Definitive Edition",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Mafia: The Old Country",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Manor Lords",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Marathon",
+   "tipo": "juego",
+   "exigencia": 72,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Marvel Rivals",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Marvel's Spider-Man 2",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Marvel's Spider-Man 2 (RT muy alto)",
+   "tipo": "juego",
+   "exigencia": 110,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Marvel's Spider-Man Remastered",
+   "tipo": "juego",
+   "exigencia": 62,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Marvel's Spider-Man: Miles Morales",
+   "tipo": "juego",
+   "exigencia": 62,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Mass Effect Legendary Edition",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Metro Exodus",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Metro Exodus Enhanced Edition (RT Extremo)",
+   "tipo": "juego",
+   "exigencia": 100,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Microsoft Flight Simulator 2024",
+   "tipo": "juego",
+   "exigencia": 92,
+   "ram_gb": 32,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Microsoft Flight Simulator 2024 (4K Ultra)",
+   "tipo": "juego",
+   "exigencia": 135,
+   "ram_gb": 32,
+   "peso_grafica": 0.5,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Minecraft",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Minecraft con shaders",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Minecraft RTX (path tracing)",
+   "tipo": "juego",
+   "exigencia": 150,
+   "ram_gb": 8,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Monster Hunter Rise",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Monster Hunter Wilds",
+   "tipo": "juego",
+   "exigencia": 92,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Monster Hunter Wilds (Ultra + texturas HD)",
+   "tipo": "juego",
+   "exigencia": 110,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Monster Hunter: World",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Mortal Kombat 1",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "NBA 2K26",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Need for Speed Heat",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Need for Speed Unbound",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "New World",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "NieR: Automata",
+   "tipo": "juego",
+   "exigencia": 30,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada",
+   "tope_fps": 60
+  },
+  {
+   "nombre": "Nioh 2",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "No Man's Sky",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Ori and the Will of the Wisps",
+   "tipo": "juego",
+   "exigencia": 25,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Outer Wilds",
+   "tipo": "juego",
+   "exigencia": 30,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Overwatch 2",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Pacific Drive",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Paladins",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Palworld",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Path of Exile",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 16,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Path of Exile 2",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Payday 2",
+   "tipo": "juego",
+   "exigencia": 30,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Payday 3",
+   "tipo": "juego",
+   "exigencia": 68,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "PEAK",
+   "tipo": "juego",
+   "exigencia": 25,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Persona 3 Reload",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Phasmophobia",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Planet Coaster 2",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Planet Zoo",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Portal 2",
+   "tipo": "juego",
+   "exigencia": 20,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Portal with RTX",
+   "tipo": "juego",
+   "exigencia": 170,
+   "ram_gb": 8,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Project Zomboid",
+   "tipo": "juego",
+   "exigencia": 30,
+   "ram_gb": 16,
+   "peso_grafica": 0.2,
+   "base": "estimada"
+  },
+  {
+   "nombre": "PUBG",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Quake II RTX",
+   "tipo": "juego",
+   "exigencia": 100,
+   "ram_gb": 8,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "R.E.P.O.",
+   "tipo": "juego",
+   "exigencia": 30,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Raft",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Rainbow Six Siege",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Ratchet & Clank: Rift Apart",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Ratchet & Clank: Rift Apart (RT Ultra)",
+   "tipo": "juego",
+   "exigencia": 95,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Ready or Not",
+   "tipo": "juego",
+   "exigencia": 72,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Red Dead Redemption 2",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Rematch",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Remnant II",
+   "tipo": "juego",
+   "exigencia": 72,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Resident Evil 2 Remake",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Resident Evil 3 Remake",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Resident Evil 4",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "prueba"
+  },
+  {
+   "nombre": "Resident Evil Requiem",
+   "tipo": "juego",
+   "exigencia": 67,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "prueba",
+   "nota_exigencia": "Deducida de una prueba con trazado de rayos, dividida por 1,7 para estimar el juego sin él."
+  },
+  {
+   "nombre": "Resident Evil Requiem (trazado de rayos máximo)",
+   "tipo": "juego",
+   "exigencia": 115,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "prueba",
+   "extremo": true,
+   "nota_exigencia": "Deducida de la prueba publicada con trazado de rayos activado (sin dividir por 1,7)."
+  },
+  {
+   "nombre": "Resident Evil Village",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Returnal",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "RimWorld",
+   "tipo": "juego",
+   "exigencia": 20,
+   "ram_gb": 16,
+   "peso_grafica": 0.1,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Roblox",
+   "tipo": "juego",
+   "exigencia": 25,
+   "ram_gb": 8,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Rocket League",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Rust",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "S.T.A.L.K.E.R. 2",
+   "tipo": "juego",
+   "exigencia": 88,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "S.T.A.L.K.E.R. 2 (Épico)",
+   "tipo": "juego",
+   "exigencia": 105,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Satisfactory",
+   "tipo": "juego",
+   "exigencia": 62,
+   "ram_gb": 16,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Schedule I",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Sea of Thieves",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Sekiro: Shadows Die Twice",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada",
+   "tope_fps": 60
+  },
+  {
+   "nombre": "Senua's Saga: Hellblade II",
+   "tipo": "juego",
+   "exigencia": 85,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Sifu",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Silent Hill 2",
+   "tipo": "juego",
+   "exigencia": 80,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Silent Hill 2 (RT Épico)",
+   "tipo": "juego",
+   "exigencia": 130,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Silent Hill f",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Skyrim (cientos de mods + ENB)",
+   "tipo": "juego",
+   "exigencia": 110,
+   "ram_gb": 32,
+   "peso_grafica": 0.55,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Slay the Spire",
+   "tipo": "juego",
+   "exigencia": 8,
+   "ram_gb": 8,
+   "peso_grafica": 0.15,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Smite 2",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Sniper Elite 5",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Sons of the Forest",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Spectre Divide",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Split Fiction",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Splitgate 2",
+   "tipo": "juego",
+   "exigencia": 52,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Star Citizen",
+   "tipo": "juego",
+   "exigencia": 80,
+   "ram_gb": 32,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Star Wars Jedi: Fallen Order",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Star Wars Jedi: Survivor",
+   "tipo": "juego",
+   "exigencia": 80,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Star Wars Outlaws",
+   "tipo": "juego",
+   "exigencia": 85,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Star Wars Outlaws (trazado de rayos Ultra)",
+   "tipo": "juego",
+   "exigencia": 150,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "StarCraft II",
+   "tipo": "juego",
+   "exigencia": 32,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Stardew Valley",
+   "tipo": "juego",
+   "exigencia": 10,
+   "ram_gb": 8,
+   "peso_grafica": 0.2,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Starfield",
+   "tipo": "juego",
+   "exigencia": 85,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "prueba"
+  },
+  {
+   "nombre": "Starfield (4K con mods de texturas)",
+   "tipo": "juego",
+   "exigencia": 120,
+   "ram_gb": 32,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Stellar Blade",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Stellaris",
+   "tipo": "juego",
+   "exigencia": 28,
+   "ram_gb": 16,
+   "peso_grafica": 0.1,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Street Fighter 6",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Stumble Guys",
+   "tipo": "juego",
+   "exigencia": 10,
+   "ram_gb": 8,
+   "peso_grafica": 0.2,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Subnautica",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 8,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Subnautica 2",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Team Fortress 2",
+   "tipo": "juego",
+   "exigencia": 20,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Teamfight Tactics",
+   "tipo": "juego",
+   "exigencia": 20,
+   "ram_gb": 8,
+   "peso_grafica": 0.25,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Tekken 8",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Terraria",
+   "tipo": "juego",
+   "exigencia": 12,
+   "ram_gb": 8,
+   "peso_grafica": 0.2,
+   "base": "estimada",
+   "tope_fps": 60
+  },
+  {
+   "nombre": "The Crew Motorfest",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "The Division 2",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "The Elder Scrolls IV: Oblivion Remastered",
+   "tipo": "juego",
+   "exigencia": 80,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "The Elder Scrolls Online",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "The Elder Scrolls V: Skyrim",
+   "tipo": "juego",
+   "exigencia": 30,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "The Finals",
+   "tipo": "juego",
+   "exigencia": 70,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "The Forest",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "The Last of Us Part I",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "The Last of Us Part II",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "The Sims 4",
+   "tipo": "juego",
+   "exigencia": 30,
+   "ram_gb": 8,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "The Witcher 3",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 8,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "The Witcher 3 (RT next-gen, Ultra+)",
+   "tipo": "juego",
+   "exigencia": 115,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Throne and Liberty",
+   "tipo": "juego",
+   "exigencia": 72,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Titanfall 2",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Total War: Warhammer III",
+   "tipo": "juego",
+   "exigencia": 72,
+   "ram_gb": 16,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Two Point Museum",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Uncharted: Legacy of Thieves",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Undertale",
+   "tipo": "juego",
+   "exigencia": 6,
+   "ram_gb": 8,
+   "peso_grafica": 0.1,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Until Dawn",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "V Rising",
+   "tipo": "juego",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Valheim",
+   "tipo": "juego",
+   "exigencia": 40,
+   "ram_gb": 8,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Valorant",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Vampire Survivors",
+   "tipo": "juego",
+   "exigencia": 10,
+   "ram_gb": 8,
+   "peso_grafica": 0.2,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Warframe",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 8,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Warhammer 40,000: Darktide",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Warhammer 40,000: Space Marine 2",
+   "tipo": "juego",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Warhammer 40,000: Space Marine 2 (Ultra, enjambres)",
+   "tipo": "juego",
+   "exigencia": 95,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Warhammer: Vermintide 2",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Watch Dogs: Legion",
+   "tipo": "juego",
+   "exigencia": 65,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Wo Long: Fallen Dynasty",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Wolfenstein II: The New Colossus",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 8,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "World of Warcraft",
+   "tipo": "juego",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Wuthering Waves",
+   "tipo": "juego",
+   "exigencia": 66,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "WWE 2K25",
+   "tipo": "juego",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "X-Plane 12",
+   "tipo": "juego",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "XDefiant",
+   "tipo": "juego",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Zenless Zone Zero",
+   "tipo": "juego",
+   "exigencia": 52,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "3ds Max",
+   "tipo": "programa",
+   "exigencia": 70,
+   "ram_gb": 32,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Affinity Photo",
+   "tipo": "programa",
+   "exigencia": 35,
+   "ram_gb": 16,
+   "peso_grafica": 0.25,
+   "base": "estimada"
+  },
+  {
+   "nombre": "After Effects",
+   "tipo": "programa",
+   "exigencia": 75,
+   "ram_gb": 32,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "After Effects (3D y 8K)",
+   "tipo": "programa",
+   "exigencia": 95,
+   "ram_gb": 32,
+   "peso_grafica": 0.4,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Android Studio",
+   "tipo": "programa",
+   "exigencia": 60,
+   "ram_gb": 32,
+   "peso_grafica": 0.05,
+   "base": "estimada"
+  },
+  {
+   "nombre": "ArchiCAD",
+   "tipo": "programa",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "AutoCAD",
+   "tipo": "programa",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Blender",
+   "tipo": "programa",
+   "exigencia": 80,
+   "ram_gb": 32,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Blender (renders pesados con Cycles)",
+   "tipo": "programa",
+   "exigencia": 110,
+   "ram_gb": 32,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "CapCut",
+   "tipo": "programa",
+   "exigencia": 25,
+   "ram_gb": 8,
+   "peso_grafica": 0.2,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Cinema 4D",
+   "tipo": "programa",
+   "exigencia": 75,
+   "ram_gb": 32,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Civil 3D",
+   "tipo": "programa",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.25,
+   "base": "estimada"
+  },
+  {
+   "nombre": "D5 Render",
+   "tipo": "programa",
+   "exigencia": 88,
+   "ram_gb": 32,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "DaVinci Resolve",
+   "tipo": "programa",
+   "exigencia": 75,
+   "ram_gb": 32,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "DaVinci Resolve (video 8K)",
+   "tipo": "programa",
+   "exigencia": 105,
+   "ram_gb": 32,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Docker y desarrollo web",
+   "tipo": "programa",
+   "exigencia": 25,
+   "ram_gb": 16,
+   "peso_grafica": 0.05,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Enscape",
+   "tipo": "programa",
+   "exigencia": 78,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Excel y análisis de datos",
+   "tipo": "programa",
+   "exigencia": 35,
+   "ram_gb": 16,
+   "peso_grafica": 0.05,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Figma",
+   "tipo": "programa",
+   "exigencia": 20,
+   "ram_gb": 8,
+   "peso_grafica": 0.1,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Fusion 360",
+   "tipo": "programa",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Godot",
+   "tipo": "programa",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "HandBrake (convertir video)",
+   "tipo": "programa",
+   "exigencia": 35,
+   "ram_gb": 8,
+   "peso_grafica": 0.25,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Houdini",
+   "tipo": "programa",
+   "exigencia": 85,
+   "ram_gb": 32,
+   "peso_grafica": 0.5,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Houdini (simulaciones grandes)",
+   "tipo": "programa",
+   "exigencia": 105,
+   "ram_gb": 32,
+   "peso_grafica": 0.5,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "IA local (modelos grandes)",
+   "tipo": "programa",
+   "exigencia": 110,
+   "ram_gb": 32,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "IA local (Stable Diffusion)",
+   "tipo": "programa",
+   "exigencia": 90,
+   "ram_gb": 32,
+   "peso_grafica": 0.75,
+   "base": "estimada"
+  },
+  {
+   "nombre": "IA local con Ollama (modelos de lenguaje)",
+   "tipo": "programa",
+   "exigencia": 90,
+   "ram_gb": 32,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Illustrator",
+   "tipo": "programa",
+   "exigencia": 40,
+   "ram_gb": 16,
+   "peso_grafica": 0.2,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Inventor",
+   "tipo": "programa",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.25,
+   "base": "estimada"
+  },
+  {
+   "nombre": "KeyShot",
+   "tipo": "programa",
+   "exigencia": 75,
+   "ram_gb": 32,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Krita",
+   "tipo": "programa",
+   "exigencia": 30,
+   "ram_gb": 8,
+   "peso_grafica": 0.25,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Lightroom",
+   "tipo": "programa",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.25,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Lumion",
+   "tipo": "programa",
+   "exigencia": 88,
+   "ram_gb": 32,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Lumion (ciudades enteras)",
+   "tipo": "programa",
+   "exigencia": 110,
+   "ram_gb": 32,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "MATLAB",
+   "tipo": "programa",
+   "exigencia": 35,
+   "ram_gb": 16,
+   "peso_grafica": 0.15,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Maya",
+   "tipo": "programa",
+   "exigencia": 70,
+   "ram_gb": 32,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Máquinas virtuales (VMware, VirtualBox)",
+   "tipo": "programa",
+   "exigencia": 30,
+   "ram_gb": 32,
+   "peso_grafica": 0.1,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Navegar y ver videos",
+   "tipo": "programa",
+   "exigencia": 10,
+   "ram_gb": 8,
+   "peso_grafica": 0.1,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Navisworks",
+   "tipo": "programa",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.25,
+   "base": "estimada"
+  },
+  {
+   "nombre": "OBS para streaming",
+   "tipo": "programa",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.4,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Octane Render (escenas complejas)",
+   "tipo": "programa",
+   "exigencia": 100,
+   "ram_gb": 32,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Ofimática y clases",
+   "tipo": "programa",
+   "exigencia": 20,
+   "ram_gb": 8,
+   "peso_grafica": 0.1,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Photoshop",
+   "tipo": "programa",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.25,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Premiere Pro",
+   "tipo": "programa",
+   "exigencia": 70,
+   "ram_gb": 32,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Producción musical",
+   "tipo": "programa",
+   "exigencia": 50,
+   "ram_gb": 16,
+   "peso_grafica": 0.05,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Programación",
+   "tipo": "programa",
+   "exigencia": 40,
+   "ram_gb": 16,
+   "peso_grafica": 0.05,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Python y ciencia de datos",
+   "tipo": "programa",
+   "exigencia": 40,
+   "ram_gb": 16,
+   "peso_grafica": 0.1,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Revit",
+   "tipo": "programa",
+   "exigencia": 70,
+   "ram_gb": 32,
+   "peso_grafica": 0.25,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Rhino 3D",
+   "tipo": "programa",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "SketchUp",
+   "tipo": "programa",
+   "exigencia": 45,
+   "ram_gb": 16,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "SolidWorks",
+   "tipo": "programa",
+   "exigencia": 60,
+   "ram_gb": 16,
+   "peso_grafica": 0.35,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Streaming y juego a la vez",
+   "tipo": "programa",
+   "exigencia": 75,
+   "ram_gb": 16,
+   "peso_grafica": 0.45,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Substance 3D Painter",
+   "tipo": "programa",
+   "exigencia": 72,
+   "ram_gb": 16,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Topaz Video AI",
+   "tipo": "programa",
+   "exigencia": 85,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Topaz Video AI (reescalar a 8K)",
+   "tipo": "programa",
+   "exigencia": 105,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "Twinmotion",
+   "tipo": "programa",
+   "exigencia": 80,
+   "ram_gb": 16,
+   "peso_grafica": 0.6,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Unity",
+   "tipo": "programa",
+   "exigencia": 55,
+   "ram_gb": 16,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Unreal Engine 5",
+   "tipo": "programa",
+   "exigencia": 85,
+   "ram_gb": 32,
+   "peso_grafica": 0.55,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Unreal Engine 5 (Lumen y Nanite)",
+   "tipo": "programa",
+   "exigencia": 115,
+   "ram_gb": 32,
+   "peso_grafica": 0.6,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "V-Ray (escenas arquitectónicas pesadas)",
+   "tipo": "programa",
+   "exigencia": 95,
+   "ram_gb": 32,
+   "peso_grafica": 0.55,
+   "base": "estimada",
+   "extremo": true
+  },
+  {
+   "nombre": "ZBrush",
+   "tipo": "programa",
+   "exigencia": 65,
+   "ram_gb": 32,
+   "peso_grafica": 0.3,
+   "base": "estimada"
+  },
+  {
+   "nombre": "Zoom y Teams (videollamadas)",
+   "tipo": "programa",
+   "exigencia": 15,
+   "ram_gb": 8,
+   "peso_grafica": 0.1,
+   "base": "estimada"
+  }
+ ],
+ "fps": [
+  {
+   "juego": "Cyberpunk 2077",
+   "gpu": "RTX 5060",
+   "fps": [
+    89,
+    55,
+    24.4
+   ],
+   "calidad": "Ultra, sin trazado de rayos",
+   "factor_calidad": 1.25,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "GamersNexus (RTX 5060)",
+   "url": "https://gamersnexus.net/gpus/forbidden-review-nvidia-rtx-5060-gpu-benchmarks",
+   "fecha": "2025-07-21",
+   "equipo": "Core i7-12700KF y DDR5-6000"
+  },
+  {
+   "juego": "Starfield",
+   "gpu": "RTX 5060",
+   "fps": [
+    66,
+    52,
+    33
+   ],
+   "calidad": "Ultra, sin trazado de rayos",
+   "factor_calidad": 1.25,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "GamersNexus (RTX 5060)",
+   "url": "https://gamersnexus.net/gpus/forbidden-review-nvidia-rtx-5060-gpu-benchmarks",
+   "fecha": "2025-07-21",
+   "equipo": "Core i7-12700KF y DDR5-6000"
+  },
+  {
+   "juego": "Starfield",
+   "gpu": "RTX 4060",
+   "fps": [
+    null,
+    47,
+    null
+   ],
+   "calidad": "Ultra, sin trazado de rayos",
+   "factor_calidad": 1.25,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "GamersNexus (RTX 5060)",
+   "url": "https://gamersnexus.net/gpus/forbidden-review-nvidia-rtx-5060-gpu-benchmarks",
+   "fecha": "2025-07-21",
+   "equipo": "Core i7-12700KF y DDR5-6000"
+  },
+  {
+   "juego": "Dragon's Dogma 2",
+   "gpu": "RTX 5060",
+   "fps": [
+    76,
+    57,
+    null
+   ],
+   "calidad": "Máximo, sin trazado de rayos",
+   "factor_calidad": 1.25,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "GamersNexus (RTX 5060)",
+   "url": "https://gamersnexus.net/gpus/forbidden-review-nvidia-rtx-5060-gpu-benchmarks",
+   "fecha": "2025-07-21",
+   "equipo": "Core i7-12700KF y DDR5-6000"
+  },
+  {
+   "juego": "Final Fantasy XIV",
+   "gpu": "RTX 5060",
+   "fps": [
+    null,
+    null,
+    47
+   ],
+   "calidad": "Máximo (Dawntrail)",
+   "factor_calidad": 1.25,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "GamersNexus (RTX 5060)",
+   "url": "https://gamersnexus.net/gpus/forbidden-review-nvidia-rtx-5060-gpu-benchmarks",
+   "fecha": "2025-07-21",
+   "equipo": "Core i7-12700KF y DDR5-6000"
+  },
+  {
+   "juego": "Resident Evil 4",
+   "gpu": "RTX 5060",
+   "fps": [
+    null,
+    91,
+    46
+   ],
+   "calidad": "Priorizar gráficos",
+   "factor_calidad": 1.25,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "GamersNexus (RTX 5060)",
+   "url": "https://gamersnexus.net/gpus/forbidden-review-nvidia-rtx-5060-gpu-benchmarks",
+   "fecha": "2025-07-21",
+   "equipo": "Core i7-12700KF y DDR5-6000"
+  },
+  {
+   "juego": "Black Myth: Wukong",
+   "gpu": "RTX 5060",
+   "fps": [
+    66,
+    46,
+    25
+   ],
+   "calidad": "Alto, sin trazado de rayos",
+   "factor_calidad": 1.0,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "GamersNexus (RTX 5060)",
+   "url": "https://gamersnexus.net/gpus/forbidden-review-nvidia-rtx-5060-gpu-benchmarks",
+   "fecha": "2025-07-21",
+   "equipo": "Core i7-12700KF y DDR5-6000"
+  },
+  {
+   "juego": "Dying Light 2",
+   "gpu": "RTX 5060",
+   "fps": [
+    null,
+    62,
+    32
+   ],
+   "calidad": "Alto (personalizado), sin trazado de rayos",
+   "factor_calidad": 1.0,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "GamersNexus (RTX 5060)",
+   "url": "https://gamersnexus.net/gpus/forbidden-review-nvidia-rtx-5060-gpu-benchmarks",
+   "fecha": "2025-07-21",
+   "equipo": "Core i7-12700KF y DDR5-6000"
+  },
+  {
+   "juego": "Final Fantasy XIV",
+   "gpu": "RTX 5070 Ti",
+   "fps": [
+    null,
+    187,
+    97
+   ],
+   "calidad": "Máximo (Dawntrail)",
+   "factor_calidad": 1.25,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "GamersNexus (RTX 5070 Ti)",
+   "url": "https://gamersnexus.net/gpus/do-not-buy-nvidia-rtx-5070-ti-gpu-absurdity-benchmarks-review",
+   "fecha": "2025-02-21"
+  },
+  {
+   "juego": "Black Myth: Wukong",
+   "gpu": "RTX 5070 Ti",
+   "fps": [
+    null,
+    87.2,
+    null
+   ],
+   "calidad": "Alto, sin trazado de rayos",
+   "factor_calidad": 1.0,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "GamersNexus (RTX 5070 Ti)",
+   "url": "https://gamersnexus.net/gpus/do-not-buy-nvidia-rtx-5070-ti-gpu-absurdity-benchmarks-review",
+   "fecha": "2025-02-21"
+  },
+  {
+   "juego": "Starfield",
+   "gpu": "RTX 5070 Ti",
+   "fps": [
+    null,
+    101,
+    68
+   ],
+   "calidad": "Ultra, sin trazado de rayos",
+   "factor_calidad": 1.25,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "GamersNexus (RTX 5070 Ti)",
+   "url": "https://gamersnexus.net/gpus/do-not-buy-nvidia-rtx-5070-ti-gpu-absurdity-benchmarks-review",
+   "fecha": "2025-02-21"
+  },
+  {
+   "juego": "Dragon's Dogma 2",
+   "gpu": "RTX 5070 Ti",
+   "fps": [
+    151,
+    null,
+    73.6
+   ],
+   "calidad": "Máximo, sin trazado de rayos",
+   "factor_calidad": 1.25,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "GamersNexus (RTX 5070 Ti)",
+   "url": "https://gamersnexus.net/gpus/do-not-buy-nvidia-rtx-5070-ti-gpu-absurdity-benchmarks-review",
+   "fecha": "2025-02-21"
+  },
+  {
+   "juego": "Resident Evil 4",
+   "gpu": "RTX 5070 Ti",
+   "fps": [
+    null,
+    null,
+    107
+   ],
+   "calidad": "Priorizar gráficos",
+   "factor_calidad": 1.25,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "GamersNexus (RTX 5070 Ti)",
+   "url": "https://gamersnexus.net/gpus/do-not-buy-nvidia-rtx-5070-ti-gpu-absurdity-benchmarks-review",
+   "fecha": "2025-02-21"
+  },
+  {
+   "juego": "Cyberpunk 2077",
+   "gpu": "RTX 4080",
+   "fps": [
+    null,
+    125,
+    61.7
+   ],
+   "calidad": "Ultra, sin trazado de rayos ni escalado",
+   "factor_calidad": 1.25,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Cyberpunk-2077-Phantom-Liberty-tech-review-Laptop-and-desktop-benchmarks.758347.0.html",
+   "equipo": "Core i9-13900K"
+  },
+  {
+   "juego": "Kingdom Come: Deliverance 2",
+   "gpu": "RTX 4080",
+   "fps": [
+    null,
+    105.5,
+    58.9
+   ],
+   "calidad": "Ultra, sin escalado",
+   "factor_calidad": 1.25,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Kingdom-Come-Deliverance-2-performance-review-A-graphic-feast-for-medieval-fans.970081.0.html",
+   "fecha": "2025-02-28",
+   "equipo": "Core i9-13900K"
+  },
+  {
+   "juego": "Baldur's Gate 3",
+   "gpu": "RTX 4080",
+   "fps": [
+    null,
+    154.6,
+    null
+   ],
+   "calidad": "Ultra",
+   "factor_calidad": 1.25,
+   "rt": false,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Baldur-s-Gate-3-tech-review-Laptop-and-desktop-benchmarks.739444.0.html",
+   "equipo": "Core i9-12900K"
+  },
+  {
+   "juego": "Resident Evil Requiem",
+   "gpu": "RTX 4080",
+   "fps": [
+    117.2,
+    79.8,
+    41.5
+   ],
+   "calidad": "Máximo con trazado de rayos alto, sin escalado",
+   "factor_calidad": 1.25,
+   "rt": true,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Resident-Evil-Requiem-blows-us-away-in-our-benchmark-test.1241698.0.html",
+   "equipo": "Core i9-13900K"
+  },
+  {
+   "juego": "Call of Duty: Black Ops 7",
+   "gpu": "RTX 4080",
+   "fps": [
+    null,
+    57,
+    31
+   ],
+   "calidad": "Extremo con trazado de rayos",
+   "factor_calidad": 1.25,
+   "rt": true,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Call-of-Duty-Black-Ops-7-Review-A-question-of-getting-the-settings-right.1166675.0.html",
+   "equipo": "Core i9-13900K"
+  },
+  {
+   "juego": "ARC Raiders",
+   "gpu": "RTX 4080",
+   "fps": [
+    null,
+    102.7,
+    61.3
+   ],
+   "calidad": "Épico con trazado de rayos épico (TSR)",
+   "factor_calidad": 1.25,
+   "rt": true,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/ARC-Raiders-review-A-contender-for-game-of-the-year.1156011.0.html",
+   "equipo": "Core i9-13900K"
+  },
+  {
+   "juego": "Forza Horizon 6",
+   "gpu": "RTX 5070 Ti",
+   "fps": [
+    null,
+    72,
+    42
+   ],
+   "calidad": "Extremo con trazado de rayos, sin escalado",
+   "factor_calidad": 1.25,
+   "rt": true,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Forza-Horizon-6-benchmark-test-Stunning-visuals-between-surprisingly-scalable-and-brutally-demanding.1296755.0.html",
+   "equipo": "Ryzen 7 9800X3D"
+  },
+  {
+   "juego": "Forza Horizon 6",
+   "gpu": "RTX 5080",
+   "fps": [
+    null,
+    null,
+    50
+   ],
+   "calidad": "Extremo con trazado de rayos, sin escalado",
+   "factor_calidad": 1.25,
+   "rt": true,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Forza-Horizon-6-benchmark-test-Stunning-visuals-between-surprisingly-scalable-and-brutally-demanding.1296755.0.html",
+   "equipo": "Ryzen 7 9800X3D"
+  },
+  {
+   "juego": "Forza Horizon 6",
+   "gpu": "RTX 5090",
+   "fps": [
+    null,
+    112,
+    68
+   ],
+   "calidad": "Extremo con trazado de rayos, sin escalado",
+   "factor_calidad": 1.25,
+   "rt": true,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Forza-Horizon-6-benchmark-test-Stunning-visuals-between-surprisingly-scalable-and-brutally-demanding.1296755.0.html",
+   "equipo": "Ryzen 7 9800X3D"
+  },
+  {
+   "juego": "Resident Evil Requiem (trazado de rayos máximo)",
+   "gpu": "RTX 4080",
+   "fps": [
+    117.2,
+    79.8,
+    41.5
+   ],
+   "calidad": "Máximo con trazado de rayos alto, sin escalado",
+   "factor_calidad": 1.25,
+   "rt": true,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Resident-Evil-Requiem-blows-us-away-in-our-benchmark-test.1241698.0.html",
+   "equipo": "Core i9-13900K"
+  },
+  {
+   "juego": "Call of Duty: Black Ops 7 (trazado de rayos extremo)",
+   "gpu": "RTX 4080",
+   "fps": [
+    null,
+    57,
+    31
+   ],
+   "calidad": "Extremo con trazado de rayos",
+   "factor_calidad": 1.25,
+   "rt": true,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Call-of-Duty-Black-Ops-7-Review-A-question-of-getting-the-settings-right.1166675.0.html",
+   "equipo": "Core i9-13900K"
+  },
+  {
+   "juego": "ARC Raiders (trazado de rayos épico)",
+   "gpu": "RTX 4080",
+   "fps": [
+    null,
+    102.7,
+    61.3
+   ],
+   "calidad": "Épico con trazado de rayos épico (TSR)",
+   "factor_calidad": 1.25,
+   "rt": true,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/ARC-Raiders-review-A-contender-for-game-of-the-year.1156011.0.html",
+   "equipo": "Core i9-13900K"
+  },
+  {
+   "juego": "Forza Horizon 6 (trazado de rayos extremo)",
+   "gpu": "RTX 5070 Ti",
+   "fps": [
+    null,
+    72,
+    42
+   ],
+   "calidad": "Extremo con trazado de rayos, sin escalado",
+   "factor_calidad": 1.25,
+   "rt": true,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Forza-Horizon-6-benchmark-test-Stunning-visuals-between-surprisingly-scalable-and-brutally-demanding.1296755.0.html",
+   "equipo": "Ryzen 7 9800X3D"
+  },
+  {
+   "juego": "Forza Horizon 6 (trazado de rayos extremo)",
+   "gpu": "RTX 5080",
+   "fps": [
+    null,
+    null,
+    50
+   ],
+   "calidad": "Extremo con trazado de rayos, sin escalado",
+   "factor_calidad": 1.25,
+   "rt": true,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Forza-Horizon-6-benchmark-test-Stunning-visuals-between-surprisingly-scalable-and-brutally-demanding.1296755.0.html",
+   "equipo": "Ryzen 7 9800X3D"
+  },
+  {
+   "juego": "Forza Horizon 6 (trazado de rayos extremo)",
+   "gpu": "RTX 5090",
+   "fps": [
+    null,
+    112,
+    68
+   ],
+   "calidad": "Extremo con trazado de rayos, sin escalado",
+   "factor_calidad": 1.25,
+   "rt": true,
+   "consultado": "2026-12-14",
+   "fuente": "Notebookcheck",
+   "url": "https://www.notebookcheck.net/Forza-Horizon-6-benchmark-test-Stunning-visuals-between-surprisingly-scalable-and-brutally-demanding.1296755.0.html",
+   "equipo": "Ryzen 7 9800X3D"
+  }
+ ],
+ "fps_modelo": {
+  "k": 11520.0,
+  "calidades": {
+   "Bajo": 0.55,
+   "Medio": 0.75,
+   "Alto": 1.0,
+   "Ultra": 1.25
+  },
+  "rho4k": 0.585,
+  "juegos_calibracion": 8,
+  "k_min": 8920,
+  "k_max": 14085,
+  "nota": "FPS(tarjeta, resolución) = FPS medido x (rendimiento de la tarjeta en la tabla de Tom's Hardware / el de la tarjeta probada). Sin prueba para el juego: FPS 2K = K x potencia/exigencia. 4K: proporción de Tom's mezclada con la de una gama alta (por la VRAM)."
+ }
+}
